@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<movie title="README" year="Unknown" genre="Unknown"><plot><text>This README describes data in the CMU Movie Summary Corpus, a collection of 42,306 movie plot summaries and metadata at both the movie level (including box office revenues, genre and date of release) and character level (including gender and estimated age).  This data supports work in the following paper:
+
+</text><entity type="PERSON">David Bamman</entity><text>, </text><entity type="PERSON">Brendan O'Connor</entity><text> and </text><entity type="PERSON">Noah Smith</entity><text>, "Learning Latent Personas of Film Characters," in: Proceedings of the Annual Meeting of </text><entity type="ORG">the Association for Computational Linguistics</entity><text> (ACL 2013), </text><entity type="GPE">Sofia</entity><text>, </text><entity type="GPE">Bulgaria</entity><text>, August 2013.
+
+All data is released under </text><entity type="ORG">a Creative Commons Attribution-ShareAlike License</entity><text>. For questions or comments, please contact </text><entity type="PERSON">David Bamman</entity><text> (dbamman@cs.cmu.edu).
+
+###
+#
+# DATA
+#
+###
+
+1. plot_summaries.txt.gz [29 M] 
+
+Plot summaries of 42,306 movies extracted from the November 2, 2012 dump of English-language </text><entity type="ORG">Wikipedia</entity><text>.  Each line contains the </text><entity type="ORG">Wikipedia</entity><text> movie ID (which indexes into movie.metadata.tsv) followed by the summary.
+
+
+2. corenlp_plot_summaries.tar.gz [628 M, separate download]
+
+The plot summaries from above, run through the </text><entity type="ORG">Stanford</entity><text> CoreNLP pipeline (tagging, parsing, </text><entity type="ORG">NER</entity><text> and coref). Each filename begins with the </text><entity type="ORG">Wikipedia</entity><text> movie ID (which indexes into movie.metadata.tsv).
+
+
+###
+#
+# </text><entity type="PERSON">METADATA</entity><text>
+#
+###
+
+3. movie.metadata.tsv.gz [3.4 M]
+
+
+</text><entity type="PERSON">Metadata</entity><text> for 81,741 movies, extracted from the Noverber 4, 2012 dump of </text><entity type="GPE">Freebase</entity><text>.  </text><entity type="PERSON">Tab</entity><text>-separated; columns:
+
+1. </text><entity type="ORG">Wikipedia</entity><text> movie ID
+2. Freebase movie ID
+3. Movie name
+4. Movie release date
+5. Movie box office revenue
+6. Movie runtime
+7. Movie languages (Freebase ID:name tuples)
+8. Movie countries (Freebase ID:name tuples)
+9. Movie genres (Freebase ID:name tuples)
+
+
+
+4. character.metadata.tsv.gz [14 M]
+
+Metadata for 450,669 characters aligned to the movies above, extracted from the Noverber 4, 2012 dump of </text><entity type="GPE">Freebase</entity><text>.  </text><entity type="PERSON">Tab</entity><text>-separated; columns:
+
+1. </text><entity type="ORG">Wikipedia</entity><text> movie ID
+2. Freebase movie ID
+3. Movie release date
+4. Character name
+5. Actor date of birth
+6. Actor gender
+7. Actor height (in meters)
+8. Actor ethnicity (Freebase ID)
+9. Actor name
+10. Actor age at movie release
+11. Freebase character/actor map ID
+12. Freebase character ID
+13. Freebase actor ID
+
+
+##
+#
+# TEST DATA
+#
+##
+
+tvtropes.clusters.txt
+
+72 character types drawn from tvtropes.com, along with 501 instances of those types.  The ID field indexes into the </text><entity type="PERSON">Freebase</entity><text> character/actor map ID in character.metadata.tsv.
+
+name.clusters.txt
+
+
+970 unique character names used in at least two different movies, along with 2,666 instances of those types.  The ID field indexes into the </text><entity type="PERSON">Freebase</entity><text> character/actor map ID in character.metadata.tsv.
+
+</text></plot></movie>

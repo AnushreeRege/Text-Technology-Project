@@ -1,0 +1,503 @@
+<?xml version='1.0' encoding='utf-8'?>
+<movie title="tvtropes.clusters" year="Unknown" genre="Unknown"><plot><text>absent_minded_professor	{"char": "Professor </text><entity type="PERSON">Philip Brainard</entity><text>", "movie": "Flubber", "id": "/m/0jy9q0", "actor": "</text><entity type="PERSON">Robin Williams</entity><text>"}
+absent_minded_professor	{"char": "Professor </text><entity type="PERSON">Keenbean</entity><text>", "movie": "</text><entity type="ORG">Richie Rich</entity><text>", "id": "/m/02vchl3", "actor": "</text><entity type="PERSON">Michael McShane</entity><text>"}
+absent_minded_professor	{"char": "Dr. </text><entity type="PERSON">Reinhardt Lane</entity><text>", "movie": "The Shadow", "id": "/m/0k6fkc", "actor": "</text><entity type="PERSON">Ian McKellen</entity><text>"}
+absent_minded_professor	{"char": "Dr. </text><entity type="PERSON">Harold Medford</entity><text>", "movie": "Them!", "id": "/m/0k6_br", "actor": "Edmund Gwenn"}
+absent_minded_professor	{"char": "</text><entity type="PERSON">Daniel Jackson</entity><text>", "movie": "Stargate", "id": "/m/0k3rhh", "actor": "</text><entity type="PERSON">James Spader</entity><text>"}
+adventurer_archaeologist	{"char": "Indiana Jones", "movie": "</text><entity type="ORG">Indiana Jones</entity><text> and </text><entity type="GPE">the Kingdom of</entity><text> the Crystal Skull", "id": "/m/0jzx78", "actor": "Harrison Ford"}
+adventurer_archaeologist	{"char": "Indiana Jones", "movie": "</text><entity type="ORG">Indiana Jones</entity><text> and the Raiders of the Lost Ark", "id": "/m/0k294p", "actor": "Harrison Ford"}
+adventurer_archaeologist	{"char": "Indiana Jones", "movie": "</text><entity type="ORG">Indiana Jones</entity><text> and the Temple of Doom", "id": "/m/0jzx9b", "actor": "Harrison Ford"}
+adventurer_archaeologist	{"char": "</text><entity type="PERSON">Evelyn Carnahan-O'Connell</entity><text>", "movie": "The Mummy", "id": "/m/0k5yzc", "actor": "Rachel Weisz"}
+arrogant_kungfu_guy	{"char": "Han", "movie": "Enter the Dragon", "id": "/m/02vd8hn", "actor": "</text><entity type="PERSON">Shih Kien</entity><text>"}
+arrogant_kungfu_guy	{"char": "</text><entity type="PERSON">Johnny Lawrence</entity><text>", "movie": "The Karate Kid", "id": "/m/0k5jyf", "actor": "</text><entity type="PERSON">William Zabka</entity><text>"}
+arrogant_kungfu_guy	{"char": "</text><entity type="PERSON">Jen Yu</entity><text>", "movie": "Crouching Tiger, </text><entity type="PERSON">Hidden Dragon</entity><text>", "id": "/m/0jwv09", "actor": "</text><entity type="PERSON">Zhang Ziyi</entity><text>"}
+arrogant_kungfu_guy	{"char": "Pai Mei", "movie": "Kill Bill Volume 2", "id": "/m/0gz3h92", "actor": "</text><entity type="PERSON">Chia Hui Liu</entity><text>"}
+arrogant_kungfu_guy	{"char": "Apollo Creed", "movie": "Rocky", "id": "/m/0k2n0d", "actor": "</text><entity type="PERSON">Carl Weathers</entity><text>"}
+arrogant_kungfu_guy	{"char": "Clubber </text><entity type="PERSON">Lang</entity><text>", "movie": "Rocky III", "id": "/m/0k2n56", "actor": "Mr. T"}
+arrogant_kungfu_guy	{"char": "Storm Shadow", "movie": "G.I. Joe: The Rise of Cobra", "id": "/m/052dfd5", "actor": "</text><entity type="PERSON">Lee Byung-Hun</entity><text>"}
+arrogant_kungfu_guy	{"char": "</text><entity type="PERSON">Kurgan</entity><text>", "movie": "Highlander", "id": "/m/02214xq", "actor": "Clancy Brown"}
+arrogant_kungfu_guy	{"char": "Anakin Skywalker", "movie": "Star Wars Episode III: Revenge of the Sith", "id": "/m/02sg5ry", "actor": "Hayden Christensen"}
+big_man_on_campus	{"char": "Guy Perkins", "movie": "Never Been Kissed", "id": "/m/02vbkvz", "actor": "</text><entity type="PERSON">Jeremy Jordan</entity><text>"}
+big_man_on_campus	{"char": "</text><entity type="PERSON">John Tucker</entity><text>", "movie": "</text><entity type="PERSON">John Tucker</entity><text> Must Die", "id": "/m/0j_6gm", "actor": "</text><entity type="PERSON">Jesse Metcalfe</entity><text>"}
+big_man_on_campus	{"char": "Woody Deane", "movie": "It's a Boy Girl Thing", "id": "/m/02vc983", "actor": "</text><entity type="PERSON">Kevin Zegers</entity><text>"}
+big_man_on_campus	{"char": "</text><entity type="PERSON">Van Wilder</entity><text>", "movie": "National Lampoon's </text><entity type="PERSON">Van Wilder</entity><text>", "id": "/m/0k14rv", "actor": "Ryan Reynolds"}
+big_man_on_campus	{"char": "</text><entity type="PERSON">Paul Metzler</entity><text>", "movie": "Election", "id": "/m/02vdf9d", "actor": "</text><entity type="PERSON">Chris Klein</entity><text>"}
+big_man_on_campus	{"char": "Troy Bolton", "movie": "High School Musical", "id": "/m/0jzdys", "actor": "</text><entity type="PERSON">Zac Efron</entity><text>"}
+big_man_on_campus	{"char": "</text><entity type="PERSON">Mike Dexter</entity><text>", "movie": "Can't Hardly Wait", "id": "/m/03jsnmf", "actor": "</text><entity type="PERSON">Peter Facinelli</entity><text>"}
+bounty_hunter	{"char": "Man with No Name", "movie": "For a Few Dollars More", "id": "/m/0jybsq", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+bounty_hunter	{"char": "Josey Wales", "movie": "The Outlaw Josey Wales", "id": "/m/0k61jr", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+bounty_hunter	{"char": "Jellon Lamb", "movie": "The Proposition", "id": "/m/06wh7_d", "actor": "</text><entity type="PERSON">John Hurt</entity><text>"}
+bounty_hunter	{"char": "Beck", "movie": "The Rundown", "id": "/m/0k6bqx", "actor": "The Rock"}
+bounty_hunter	{"char": "</text><entity type="PERSON">Rick Deckard</entity><text>", "movie": "</text><entity type="PERSON">Blade Runner</entity><text>", "id": "/m/0jvhbm", "actor": "Harrison Ford"}
+bounty_hunter	{"char": "</text><entity type="PERSON">Leonard Smalls</entity><text>", "movie": "Raising Arizona", "id": "/m/02vbtgt", "actor": "Randall \"Tex\" Cobb"}
+bounty_hunter	{"char": "</text><entity type="PERSON">Jack Walsh</entity><text>", "movie": "Midnight Run", "id": "/m/0k0n9r", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+bounty_hunter	{"char": "Milo Boyd", "movie": "The Bounty Hunter", "id": "/m/0772tb3", "actor": "</text><entity type="PERSON">Gerard Butler</entity><text>"}
+bounty_hunter	{"char": "Toombs", "movie": "The Chronicles of Riddick", "id": "/m/0k4qdz", "actor": "Nick Chinlund"}
+bounty_hunter	{"char": "</text><entity type="PERSON">Nick Randall</entity><text>", "movie": "Wanted: Dead or Alive", "id": "/m/03jsm0f", "actor": "Rutger Hauer"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Gemma Honeycutt</entity><text>", "movie": "Fool's Gold", "id": "/m/04dddz5", "actor": "Alexis Dziena"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Matt Mateo</entity><text>", "movie": "The Opposite of Sex", "id": "/m/02tbdw7", "actor": "</text><entity type="PERSON">Ivan Sergei</entity><text>"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Paul Metzler</entity><text>", "movie": "Election", "id": "/m/02vdf9d", "actor": "</text><entity type="PERSON">Chris Klein</entity><text>"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Shelley Darlingson</entity><text>", "movie": "The House Bunny", "id": "/m/04dgw4t", "actor": "Anna </text><entity type="PERSON">Faris</entity><text>"}
+brainless_beauty	{"char": "Brace Channing", "movie": "My Favorite Martian", "id": "/m/03lvf22", "actor": "</text><entity type="PERSON">Elizabeth Hurley</entity><text>"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Mia</entity><text>", "movie": "Stan Helsing", "id": "/m/0gc3g1p", "actor": "Desi Lydic"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Marcia Brady</entity><text>", "movie": "The Brady Bunch Movie", "id": "/m/0k4k_5", "actor": "</text><entity type="PERSON">Christine Taylor</entity><text>"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Chris</entity><text>", "movie": "</text><entity type="PERSON">Roxanne</entity><text>", "id": "/m/0k2q15", "actor": "</text><entity type="PERSON">Rick Rossovich</entity><text>"}
+brainless_beauty	{"char": "Buffy Summers", "movie": "Buffy the Vampire Slayer", "id": "/m/0jvy0r", "actor": "</text><entity type="PERSON">Kristy Swanson</entity><text>"}
+brainless_beauty	{"char": "Brad", "movie": "Extract", "id": "/m/0b3trzf", "actor": "Dustin Milligan"}
+brainless_beauty	{"char": "</text><entity type="PERSON">Jack Bartlett</entity><text>", "movie": "</text><entity type="ORG">Sugar &amp; Spice</entity><text>", "id": "/m/0cg2m9s", "actor": "</text><entity type="PERSON">James Marsden</entity><text>"}
+brainless_beauty	{"char": "Maggie Feller", "movie": "In Her Shoes", "id": "/m/0jzvtp", "actor": "</text><entity type="PERSON">Cameron Diaz</entity><text>"}
+broken_bird	{"char": "Chelsea Deardon", "movie": "Legal Eagles", "id": "/m/0j_wlm", "actor": "</text><entity type="PERSON">Daryl Hannah</entity><text>"}
+broken_bird	{"char": "Mad Hatter", "movie": "Alice in Wonderland", "id": "/m/04q4dng", "actor": "Johnny Depp"}
+broken_bird	{"char": "</text><entity type="PERSON">Nicole Oakley</entity><text>", "movie": "Crazy/Beautiful", "id": "/m/0jwrqb", "actor": "Kirsten Dunst"}
+broken_bird	{"char": "Annie Newton", "movie": "The Invisible", "id": "/m/02tbbww", "actor": "Margarita Levieva"}
+broken_bird	{"char": "Nina Sayers", "movie": "Black Swan", "id": "/m/0cccx3m", "actor": "Natalie Portman"}
+bromantic_foil	{"char": "Randal Graves", "movie": "Clerks.", "id": "/m/0jwj18", "actor": "</text><entity type="PERSON">Jeff Anderson</entity><text>"}
+bromantic_foil	{"char": "Randal Graves", "movie": "Clerks II", "id": "/m/09vvrb_", "actor": "</text><entity type="PERSON">Jeff Anderson</entity><text>"}
+bromantic_foil	{"char": "</text><entity type="PERSON">Brodie Bruce</entity><text>", "movie": "Mallrats", "id": "/m/07ldy8x", "actor": "</text><entity type="PERSON">Jason Lee</entity><text>"}
+bromantic_foil	{"char": "Banky Edwards", "movie": "Chasing Amy", "id": "/m/05ckj7h", "actor": "</text><entity type="PERSON">Jason Lee</entity><text>"}
+bromantic_foil	{"char": "</text><entity type="PERSON">Ed</entity><text>", "movie": "Shaun of the Dead", "id": "/m/0k35nb", "actor": "</text><entity type="PERSON">Nick Frost</entity><text>"}
+bruiser_with_a_soft_center	{"char": "Hellboy", "movie": "Hellboy: Blood and Iron", "id": "/m/0jzb66", "actor": "</text><entity type="PERSON">Ron Perlman</entity><text>"}
+bruiser_with_a_soft_center	{"char": "Tron", "movie": "Tron", "id": "/m/0hcfdd1", "actor": "</text><entity type="PERSON">Bruce Boxleitner</entity><text>"}
+bruiser_with_a_soft_center	{"char": "</text><entity type="PERSON">James Bond</entity><text>", "movie": "Casino Royale", "id": "/m/02hw79s", "actor": "</text><entity type="PERSON">Daniel Craig</entity><text>"}
+bully	{"char": "Biff Tannen", "movie": "Back to the Future", "id": "/m/0jty60", "actor": "</text><entity type="PERSON">Thomas F. Wilson</entity><text>"}
+bully	{"char": "Scut Farkus", "movie": "A Christmas Story", "id": "/m/0jsprx", "actor": "Zack Ward"}
+bully	{"char": "</text><entity type="PERSON">Vanessa</entity><text>", "movie": "The Grudge 2", "id": "/m/0k592n", "actor": "Teresa Palmer"}
+byronic_hero	{"char": "</text><entity type="PERSON">Jake LaMotta</entity><text>", "movie": "Raging Bull", "id": "/m/0k28_g", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+byronic_hero	{"char": "</text><entity type="PERSON">James Bond</entity><text>", "movie": "Casino Royale", "id": "/m/02hw79s", "actor": "</text><entity type="PERSON">Daniel Craig</entity><text>"}
+byronic_hero	{"char": "Travis Bickle", "movie": "Taxi Driver", "id": "/m/0k43s9", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+byronic_hero	{"char": "Anakin Skywalker", "movie": "Star Wars Episode III: Revenge of the Sith", "id": "/m/02sg5ry", "actor": "Hayden Christensen"}
+byronic_hero	{"char": "</text><entity type="PERSON">Martin Q. Blank</entity><text>", "movie": "Grosse Pointe Blank", "id": "/m/0jz0wk", "actor": "</text><entity type="PERSON">John Cusack</entity><text>"}
+byronic_hero	{"char": "Brand Hauser", "movie": "War Inc.", "id": "/m/02vczvr", "actor": "</text><entity type="PERSON">John Cusack</entity><text>"}
+byronic_hero	{"char": "Cobb", "movie": "Inception", "id": "/m/0667g_f", "actor": "Leonardo DiCaprio"}
+byronic_hero	{"char": "Achilles", "movie": "Troy", "id": "/m/0k7ckp", "actor": "Brad Pitt"}
+byronic_hero	{"char": "</text><entity type="PERSON">Britt Reid</entity><text>", "movie": "The Green Hornet", "id": "/m/0h5m_9x", "actor": "</text><entity type="PERSON">Seth Rogen</entity><text>"}
+byronic_hero	{"char": "Donnie Darko", "movie": "Donnie Darko", "id": "/m/0jxftx", "actor": "</text><entity type="PERSON">Jake Gyllenhaal</entity><text>"}
+byronic_hero	{"char": "Captain </text><entity type="PERSON">Jack Sparrow</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xxm", "actor": "Johnny Depp"}
+byronic_hero	{"char": "</text><entity type="PERSON">John Wilmot</entity><text>, </text><entity type="PERSON">2nd Earl</entity><text> of Rochester", "movie": "The Libertine", "id": "/m/0k5ptk", "actor": "Johnny Depp"}
+byronic_hero	{"char": "</text><entity type="PERSON">Robert Angier</entity><text>", "movie": "The Prestige", "id": "/m/0k65k8", "actor": "Hugh Jackman"}
+byronic_hero	{"char": "</text><entity type="PERSON">Tony Stark</entity><text>", "movie": "Iron Man", "id": "/m/0j1__hv", "actor": "</text><entity type="PERSON">Robert Downey Jr.</entity><text>"}
+byronic_hero	{"char": "</text><entity type="PERSON">Loki</entity><text>", "movie": "Thor", "id": "/m/0855mjk", "actor": "</text><entity type="PERSON">Tom Hiddleston</entity><text>"}
+byronic_hero	{"char": "</text><entity type="PERSON">Lenny Nero</entity><text>", "movie": "Strange Days", "id": "/m/0k3tt_", "actor": "</text><entity type="PERSON">Ralph Fiennes</entity><text>"}
+byronic_hero	{"char": "Bill 'The Butcher' Cutting", "movie": "Gangs of New York", "id": "/m/0jynbm", "actor": "</text><entity type="PERSON">Daniel Day-Lewis</entity><text>"}
+casanova	{"char": "Giacomo Casanova", "movie": "Casanova", "id": "/m/0jw4mw", "actor": "Heath Ledger"}
+casanova	{"char": "Telly", "movie": "Kids", "id": "/m/0j_flm", "actor": "Leo Fitzpatrick"}
+casanova	{"char": "</text><entity type="PERSON">Tony Stark</entity><text>", "movie": "Iron Man", "id": "/m/0j1__hv", "actor": "</text><entity type="PERSON">Robert Downey Jr.</entity><text>"}
+casanova	{"char": "Dorian Gray", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0dkcy1f", "actor": "Stuart Townsend"}
+casanova	{"char": "</text><entity type="PERSON">John Wilmot</entity><text>, </text><entity type="PERSON">2nd Earl</entity><text> of Rochester", "movie": "The Libertine", "id": "/m/0k5ptk", "actor": "Johnny Depp"}
+casanova	{"char": "Timothy", "movie": "The Long Kiss Goodnight", "id": "/m/02vch3p", "actor": "</text><entity type="PERSON">Craig Bierko</entity><text>"}
+casanova	{"char": "</text><entity type="PERSON">Johnny Wickham</entity><text>", "movie": "Bride and Prejudice", "id": "/m/0cf_wtd", "actor": "Daniel Gillies"}
+chanteuse	{"char": "Jessica Rabbit", "movie": "Who Framed Roger Rabbit", "id": "/m/02wszk9", "actor": "</text><entity type="PERSON">Kathleen Turner</entity><text>"}
+chanteuse	{"char": "</text><entity type="PERSON">Tina Carlyle</entity><text>", "movie": "The Mask", "id": "/m/0k5wls", "actor": "</text><entity type="PERSON">Cameron Diaz</entity><text>"}
+chanteuse	{"char": "</text><entity type="PERSON">Susie Diamond</entity><text>", "movie": "The Fabulous Baker Boys", "id": "/m/0k50tl", "actor": "</text><entity type="PERSON">Michelle Pfeiffer</entity><text>"}
+chanteuse	{"char": "Sugar </text><entity type="PERSON">Kane Kowalczyk</entity><text>", "movie": "Some Like It Hot", "id": "/m/0k3j8v", "actor": "</text><entity type="PERSON">Marilyn Monroe</entity><text>"}
+chanteuse	{"char": "Dorothy Vallens", "movie": "Blue Velvet", "id": "/m/0jvlc4", "actor": "Isabella Rossellini"}
+chanteuse	{"char": "</text><entity type="PERSON">Ellen Aim</entity><text>", "movie": "Streets of Fire", "id": "/m/0k3w12", "actor": "</text><entity type="PERSON">Diane Lane</entity><text>"}
+charmer	{"char": "</text><entity type="PERSON">James Bond</entity><text>", "movie": "Casino Royale", "id": "/m/02hw79s", "actor": "</text><entity type="PERSON">Daniel Craig</entity><text>"}
+charmer	{"char": "Han Solo", "movie": "Star Wars Episode IV: A New Hope", "id": "/m/0k3r1_", "actor": "Harrison Ford"}
+charmer	{"char": "Captain </text><entity type="PERSON">Jack Sparrow</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xxm", "actor": "Johnny Depp"}
+charmer	{"char": "</text><entity type="PERSON">Frank Abagnale Jr.</entity><text>", "movie": "Catch Me If You Can", "id": "/m/0jw5pq", "actor": "Leonardo DiCaprio"}
+charmer	{"char": "</text><entity type="PERSON">Harold Hill</entity><text>", "movie": "The Music Man", "id": "/m/04hv61w", "actor": "</text><entity type="PERSON">Matthew Broderick</entity><text>"}
+charmer	{"char": "</text><entity type="PERSON">Flynn Rider</entity><text>", "movie": "Tangled", "id": "/m/07sl05m", "actor": "Zachary Levi"}
+charmer	{"char": "Hannibal Lecter", "movie": "The Silence of the Lambs", "id": "/m/0k6g86", "actor": "</text><entity type="PERSON">Anthony Hopkins</entity><text>"}
+child_prodigy	{"char": "Anakin Skywalker", "movie": "Star Wars Episode I: </text><entity type="ORG">The Phantom Menace</entity><text>", "id": "/m/02sg5rn", "actor": "</text><entity type="PERSON">Jake Lloyd</entity><text>"}
+child_prodigy	{"char": "</text><entity type="PERSON">Chris Knight</entity><text>", "movie": "Real Genius", "id": "/m/0k2ckt", "actor": "Val Kilmer"}
+classy_cat_burglar	{"char": "Danielle Foussard", "movie": "To Catch a Thief", "id": "/m/02vbgd1", "actor": "Brigitte Auber"}
+consummate_professional	{"char": "</text><entity type="PERSON">Frank Martin</entity><text>", "movie": "The Transporter", "id": "/m/0k6r5t", "actor": "</text><entity type="PERSON">Jason Statham</entity><text>"}
+consummate_professional	{"char": "Agent </text><entity type="PERSON">Smith</entity><text>", "movie": "The Matrix", "id": "/m/0k5wz1", "actor": "Hugo Weaving"}
+consummate_professional	{"char": "The Professor", "movie": "The Bourne Identity", "id": "/m/0k4kdl", "actor": "Clive Owen"}
+consummate_professional	{"char": "Sam 'Ace' Rothstein", "movie": "Casino", "id": "/m/0jw4vx", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Dick Jones</entity><text>", "movie": "</text><entity type="ORG">RoboCop</entity><text>", "id": "/m/0k2m8v", "actor": "Ronny Cox"}
+corrupt_corporate_executive	{"char": "Cutler Beckett", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xyw", "actor": "</text><entity type="PERSON">Tom Hollander</entity><text>"}
+corrupt_corporate_executive	{"char": "Cutler Beckett", "movie": "Pirates of the Caribbean: At World's End", "id": "/m/0k1xwx", "actor": "</text><entity type="PERSON">Tom Hollander</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Max Zorin</entity><text>", "movie": "A View to a Kill", "id": "/m/02xl2ny", "actor": "</text><entity type="PERSON">Christopher Walken</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Carter Burke</entity><text>", "movie": "Aliens", "id": "/m/0jt8n6", "actor": "</text><entity type="PERSON">Paul Reiser</entity><text>"}
+corrupt_corporate_executive	{"char": "Noah Cross", "movie": "Chinatown", "id": "/m/0jwcjw", "actor": "</text><entity type="PERSON">John Huston</entity><text>"}
+corrupt_corporate_executive	{"char": "Doctor </text><entity type="PERSON">Doom</entity><text>", "movie": "Fantastic Four", "id": "/m/0jy24c", "actor": "Julian McMahon"}
+corrupt_corporate_executive	{"char": "Kingpin", "movie": "Daredevil", "id": "/m/0jwz5q", "actor": "</text><entity type="PERSON">Michael Clarke Duncan</entity><text>"}
+corrupt_corporate_executive	{"char": "Judge </text><entity type="PERSON">Doom</entity><text>", "movie": "Who Framed Roger Rabbit", "id": "/m/0k81j_", "actor": "</text><entity type="PERSON">Christopher Lloyd</entity><text>"}
+corrupt_corporate_executive	{"char": "Conal Cochran", "movie": "Halloween III: Season of the </text><entity type="ORG">Witch</entity><text>", "id": "/m/0jz33w", "actor": "</text><entity type="PERSON">Dan O'Herlihy</entity><text>"}
+corrupt_corporate_executive	{"char": "Mayor </text><entity type="PERSON">Augustus Maywho</entity><text>", "movie": "How the Grinch Stole Christmas!", "id": "/m/0jzmfp", "actor": "</text><entity type="PERSON">Jeffrey Tambor</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Henry F. Potter</entity><text>", "movie": "It's a Wonderful Life", "id": "/m/0j_11c", "actor": "Lionel Barrymore"}
+corrupt_corporate_executive	{"char": "Royalton", "movie": "Speed Racer", "id": "/m/03jqz37", "actor": "</text><entity type="PERSON">Roger Allam</entity><text>"}
+corrupt_corporate_executive	{"char": "B.Z.", "movie": "</text><entity type="PERSON">Santa Claus</entity><text>: The Movie", "id": "/m/0k2w67", "actor": "</text><entity type="PERSON">John Lithgow</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Les Grossman</entity><text>", "movie": "Tropic Thunder", "id": "/m/0gyjwgg", "actor": "</text><entity type="PERSON">Tom Cruise</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">James McCullen - 1641</entity><text>", "movie": "G.I. Joe: The Rise of Cobra", "id": "/m/0h5q191", "actor": "</text><entity type="PERSON">David Murray</entity><text>"}
+corrupt_corporate_executive	{"char": "Ed Dillinger", "movie": "Tron", "id": "/m/0k7cbx", "actor": "</text><entity type="PERSON">David Warner</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Ian Hawke</entity><text>", "movie": "</text><entity type="PERSON">Alvin</entity><text> and the Chipmunks", "id": "/m/03kyztz", "actor": "David Cross"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Jack Bennett</entity><text>", "movie": "Edge of Darkness", "id": "/m/08cwjsb", "actor": "</text><entity type="PERSON">Danny Huston</entity><text>"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Charles Travis</entity><text>", "movie": "Congo", "id": "/m/02vclwl", "actor": "Bruce Campbell"}
+corrupt_corporate_executive	{"char": "</text><entity type="PERSON">Gary Winston</entity><text>", "movie": "Antitrust", "id": "/m/02vbk_v", "actor": "</text><entity type="PERSON">Tim Robbins</entity><text>"}
+corrupt_corporate_executive	{"char": "Dietrich Banning", "movie": "The </text><entity type="GPE">Tuxedo</entity><text>", "id": "/m/0cgn58l", "actor": "Ritchie Coster"}
+corrupt_corporate_executive	{"char": "Ratchet", "movie": "Robots", "id": "/m/0k2mmy", "actor": "Greg Kinnear"}
+coward	{"char": "Beni Gabor", "movie": "The Mummy", "id": "/m/03jskk3", "actor": "</text><entity type="PERSON">Kevin J. O'Connor</entity><text>"}
+coward	{"char": "Lt. Roget / Singing man", "movie": "Paths of Glory", "id": "/m/0cc_884", "actor": "</text><entity type="PERSON">Wayne Morris</entity><text>"}
+coward	{"char": "Captain </text><entity type="PERSON">Jack Sparrow</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xxm", "actor": "Johnny Depp"}
+coward	{"char": "</text><entity type="PERSON">Carter Burke</entity><text>", "movie": "Aliens", "id": "/m/0jt8n6", "actor": "</text><entity type="PERSON">Paul Reiser</entity><text>"}
+coward	{"char": "Ike Clanton", "movie": "Tombstone", "id": "/m/0cg418l", "actor": "</text><entity type="PERSON">Stephen Lang</entity><text>"}
+coward	{"char": "</text><entity type="PERSON">Cpl</entity><text>. </text><entity type="PERSON">Timothy P. Upham</entity><text>", "movie": "Saving Private Ryan", "id": "/m/040qvsz", "actor": "Jeremy Davies"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Jake LaMotta</entity><text>", "movie": "Raging Bull", "id": "/m/0k28_g", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+crazy_jealous_guy	{"char": "Sir </text><entity type="PERSON">Alfred De Carter</entity><text>", "movie": "Unfaithfully Yours", "id": "/m/02vct43", "actor": "Rex Harrison"}
+crazy_jealous_guy	{"char": "Heathcliff", "movie": "Wuthering Heights", "id": "/m/0k86mc", "actor": "Laurence Olivier"}
+crazy_jealous_guy	{"char": "Alisdair Stewart", "movie": "The </text><entity type="PERSON">Piano</entity><text>", "id": "/m/0k63tb", "actor": "</text><entity type="PERSON">Sam Neill</entity><text>"}
+crazy_jealous_guy	{"char": "Dr. </text><entity type="PERSON">Stephen Fleming</entity><text>", "movie": "Damage", "id": "/m/0jwy3x", "actor": "Jeremy Irons"}
+crazy_jealous_guy	{"char": "Otto", "movie": "A Fish Called </text><entity type="PERSON">Wanda</entity><text>", "id": "/m/0jsqxv", "actor": "</text><entity type="PERSON">Kevin Kline</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Frank N. Furter</entity><text>", "movie": "The Rocky Horror Picture Show", "id": "/m/0k69_1", "actor": "</text><entity type="PERSON">Tim Curry</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">David McCall</entity><text>", "movie": "Fear", "id": "/m/0jy3_h", "actor": "</text><entity type="PERSON">Mark Wahlberg</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Bud White</entity><text>", "movie": "L.A. Confidential", "id": "/m/0j_n0t", "actor": "</text><entity type="PERSON">Russell Crowe</entity><text>"}
+crazy_jealous_guy	{"char": "Tony Montana", "movie": "Scarface", "id": "/m/02_8_nx", "actor": "</text><entity type="PERSON">Al Pacino</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Martin Burney</entity><text>", "movie": "Sleeping with the Enemy", "id": "/m/0k3ddh", "actor": "</text><entity type="PERSON">Patrick Bergin</entity><text>"}
+crazy_jealous_guy	{"char": "Sam 'Ace' Rothstein", "movie": "Casino", "id": "/m/0jw4vx", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Tommy DeVito</entity><text>", "movie": "Goodfellas", "id": "/m/0jyytb", "actor": "Joe Pesci"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">John Lotter</entity><text>", "movie": "Boys Don't Cry", "id": "/m/0jvqzw", "actor": "</text><entity type="PERSON">Peter Sarsgaard</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Jake McKenna</entity><text>", "movie": "U Turn", "id": "/m/0k7gxk", "actor": "</text><entity type="PERSON">Nick Nolte</entity><text>"}
+crazy_jealous_guy	{"char": "Duke of Monroth", "movie": "Moulin Rouge!", "id": "/m/0k0vyn", "actor": "</text><entity type="PERSON">Richard Roxburgh</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Bill</entity><text>", "movie": "Kill Bill Volume 1", "id": "/m/0j_fvv", "actor": "</text><entity type="PERSON">David Carradine</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Bobby Tennison</entity><text>", "movie": "No One Would Tell", "id": "/m/0g9k2p6", "actor": "Fred Savage"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Johnny Farrell</entity><text>", "movie": "Gilda", "id": "/m/0jysmq", "actor": "</text><entity type="PERSON">Glenn Ford</entity><text>"}
+crazy_jealous_guy	{"char": "Takeo", "movie": "The Grudge", "id": "/m/0hgc9dq", "actor": "</text><entity type="PERSON">Takashi Matsuyama</entity><text>"}
+crazy_jealous_guy	{"char": "Guy", "movie": "Swimming with Sharks", "id": "/m/021_h9h", "actor": "</text><entity type="PERSON">Frank Whaley</entity><text>"}
+crazy_jealous_guy	{"char": "Blue", "movie": "Sucker Punch", "id": "/m/0850_tx", "actor": "</text><entity type="PERSON">Oscar Isaac</entity><text>"}
+crazy_jealous_guy	{"char": "Tony Wendice", "movie": "Dial M for Murder", "id": "/m/0jx7qr", "actor": "Ray Milland"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Steven Taylor</entity><text>", "movie": "A Perfect Murder", "id": "/m/0jsw40", "actor": "</text><entity type="PERSON">Michael Douglas</entity><text>"}
+crazy_jealous_guy	{"char": "</text><entity type="PERSON">Geoffrey Clifton</entity><text>", "movie": "The English Patient", "id": "/m/0k4_tz", "actor": "</text><entity type="PERSON">Colin Firth</entity><text>"}
+crazy_survivalist	{"char": "Harlan Ogilvy", "movie": "War of the Worlds", "id": "/m/0k7w6s", "actor": "</text><entity type="PERSON">Tim Robbins</entity><text>"}
+crazy_survivalist	{"char": "Eli", "movie": "The Book of Eli", "id": "/m/05nv915", "actor": "</text><entity type="ORG">Denzel Washington</entity><text>"}
+crazy_survivalist	{"char": "Marvin Boggs", "movie": "Red", "id": "/m/0b7n5zy", "actor": "</text><entity type="PERSON">John Malkovich</entity><text>"}
+cultured_badass	{"char": "</text><entity type="PERSON">James Bond</entity><text>", "movie": "Casino Royale", "id": "/m/02hw79s", "actor": "</text><entity type="PERSON">Daniel Craig</entity><text>"}
+cultured_badass	{"char": "Dorian Gray", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0dkcy1f", "actor": "Stuart Townsend"}
+cultured_badass	{"char": "Everett Hitch", "movie": "Appaloosa", "id": "/m/04601vx", "actor": "</text><entity type="PERSON">Viggo Mortensen</entity><text>"}
+cultured_badass	{"char": "Leopold", "movie": "Kate &amp; Leopold", "id": "/m/02tb9_v", "actor": "Hugh Jackman"}
+cultured_badass	{"char": "Hannibal Lecter", "movie": "The Silence of the Lambs", "id": "/m/0k6g86", "actor": "</text><entity type="PERSON">Anthony Hopkins</entity><text>"}
+cultured_badass	{"char": "Ghost Dog", "movie": "Ghost Dog: The Way of the Samurai", "id": "/m/0jyr6h", "actor": "Forest Whitaker"}
+cultured_badass	{"char": "Dupont", "movie": "Equilibrium", "id": "/m/0jxwqx", "actor": "</text><entity type="PERSON">Angus Macfadyen</entity><text>"}
+cultured_badass	{"char": "</text><entity type="PERSON">Arthur Burns</entity><text>", "movie": "The Proposition", "id": "/m/0k66rt", "actor": "</text><entity type="PERSON">Danny Huston</entity><text>"}
+dean_bitterman	{"char": "</text><entity type="PERSON">Richard Vernon</entity><text>", "movie": "The Breakfast Club", "id": "/m/0k4l6b", "actor": "</text><entity type="PERSON">Paul Gleason</entity><text>"}
+dean_bitterman	{"char": "Ed Rooney", "movie": "</text><entity type="PERSON">Ferris Bueller's</entity><text> Day Off", "id": "/m/0jy52w", "actor": "</text><entity type="PERSON">Jeffrey Jones</entity><text>"}
+dean_bitterman	{"char": "Mr. </text><entity type="PERSON">Nolan</entity><text>", "movie": "Dead Poets Society", "id": "/m/0jx21w", "actor": "</text><entity type="PERSON">Norman Lloyd</entity><text>"}
+dean_bitterman	{"char": "</text><entity type="PERSON">Dean Richmond</entity><text>", "movie": "The Nutty Professor", "id": "/m/0k60j5", "actor": "</text><entity type="PERSON">Larry Miller</entity><text>"}
+dirty_cop	{"char": "Alonzo", "movie": "Training Day", "id": "/m/0k79b3", "actor": "</text><entity type="ORG">Denzel Washington</entity><text>"}
+dirty_cop	{"char": "Dennis Peck", "movie": "Internal Affairs", "id": "/m/0jzyzv", "actor": "</text><entity type="PERSON">Richard Gere</entity><text>"}
+dirty_cop	{"char": "</text><entity type="PERSON">Colin Sullivan</entity><text>", "movie": "The Departed", "id": "/m/0k4xjq", "actor": "</text><entity type="PERSON">Matt Damon</entity><text>"}
+dirty_cop	{"char": "Police Captain </text><entity type="PERSON">Hank Quinlan</entity><text>", "movie": "Touch of Evil", "id": "/m/0k78gf", "actor": "</text><entity type="PERSON">Orson Welles</entity><text>"}
+dirty_cop	{"char": "Rooster", "movie": "Righteous Kill", "id": "/m/02vcq3r", "actor": "</text><entity type="PERSON">Al Pacino</entity><text>"}
+dirty_cop	{"char": "</text><entity type="PERSON">Abel Turner</entity><text>", "movie": "Lakeview Terrace", "id": "/m/02tb650", "actor": "</text><entity type="PERSON">Samuel L. Jackson</entity><text>"}
+dirty_cop	{"char": "The Lieutenant", "movie": "Bad Lieutenant", "id": "/m/0jtz28", "actor": "Harvey Keitel"}
+ditz	{"char": "Cher Horowitz", "movie": "Clueless", "id": "/m/0jwjsy", "actor": "</text><entity type="PERSON">Alicia Silverstone</entity><text>"}
+ditz	{"char": "Mr. </text><entity type="PERSON">Bean</entity><text>", "movie": "Mr. </text><entity type="PERSON">Bean</entity><text>'s Holiday", "id": "/m/0jygqg", "actor": "Rowan Atkinson"}
+ditz	{"char": "</text><entity type="PERSON">Arthur Bach</entity><text>", "movie": "</text><entity type="PERSON">Arthur</entity><text>", "id": "/m/0ghdkxh", "actor": "Russell Brand"}
+ditz	{"char": "Nick", "movie": "30 Minutes or Less", "id": "/m/0gvd8dq", "actor": "</text><entity type="PERSON">Jesse Eisenberg</entity><text>"}
+ditz	{"char": "</text><entity type="PERSON">Henry Roth</entity><text>", "movie": "50 First Dates", "id": "/m/0jsll5", "actor": "Adam Sandler"}
+ditz	{"char": "</text><entity type="PERSON">Michael Newman</entity><text>", "movie": "Click", "id": "/m/0jwj2t", "actor": "Adam Sandler"}
+ditz	{"char": "</text><entity type="PERSON">Chuck Levine</entity><text>", "movie": "I Now Pronounce You Chuck and </text><entity type="PERSON">Larry</entity><text>", "id": "/m/02vbl__", "actor": "Adam Sandler"}
+doormat	{"char": "</text><entity type="PERSON">George McFly</entity><text>", "movie": "Back to the Future", "id": "/m/0jty5w", "actor": "Crispin Glover"}
+doormat	{"char": "</text><entity type="PERSON">Harry Dunne</entity><text>", "movie": "Dumb &amp; Dumber", "id": "/m/0jxmxp", "actor": "Jeff Daniels"}
+doormat	{"char": "Belle", "movie": "Beauty and the Beast: The Enchanted Christmas", "id": "/m/0fprkm7", "actor": "</text><entity type="PERSON">Paige O'Hara</entity><text>"}
+doormat	{"char": "Stu Price", "movie": "The Hangover", "id": "/m/05srhg_", "actor": "Ed Helms"}
+drill_sargeant_nasty	{"char": "Gny. Sgt. </text><entity type="PERSON">Hartman</entity><text>", "movie": "Full Metal Jacket", "id": "/m/0jykjt", "actor": "</text><entity type="PERSON">R. Lee Ermey</entity><text>"}
+drill_sargeant_nasty	{"char": "Master Chief </text><entity type="PERSON">John James Urgayle</entity><text>", "movie": "G.I. Jane", "id": "/m/0jylf1", "actor": "</text><entity type="PERSON">Viggo Mortensen</entity><text>"}
+drill_sargeant_nasty	{"char": "Sgt. Hulka", "movie": "Stripes", "id": "/m/022108v", "actor": "Warren Oates"}
+drill_sargeant_nasty	{"char": "Sergeant Thomas Highway", "movie": "Heartbreak Ridge", "id": "/m/0jz8d6", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+drill_sargeant_nasty	{"char": "Staff </text><entity type="PERSON">Sergeant Robert Barnes</entity><text>", "movie": "Platoon", "id": "/m/0k1yyt", "actor": "</text><entity type="PERSON">Tom Berenger</entity><text>"}
+drill_sargeant_nasty	{"char": "Maj. </text><entity type="PERSON">John Reisman</entity><text>", "movie": "The Dirty Dozen: The Next Mission", "id": "/m/0b78ft6", "actor": "</text><entity type="PERSON">Lee Marvin</entity><text>"}
+dumb_blonde	{"char": "Kitty Packard", "movie": "Dinner at Eight", "id": "/m/0jx9zj", "actor": "</text><entity type="PERSON">Jean Harlow</entity><text>"}
+dumb_blonde	{"char": "</text><entity type="PERSON">Cindy Campbell</entity><text>", "movie": "Scary Movie 4", "id": "/m/0k2y_7", "actor": "Anna </text><entity type="PERSON">Faris</entity><text>"}
+dumb_blonde	{"char": "</text><entity type="PERSON">Cindy Campbell</entity><text>", "movie": "Scary Movie 3", "id": "/m/0k2z05", "actor": "Anna </text><entity type="PERSON">Faris</entity><text>"}
+dumb_blonde	{"char": "Brandi", "movie": "Observe and Report", "id": "/m/059sp8v", "actor": "Anna </text><entity type="PERSON">Faris</entity><text>"}
+dumb_blonde	{"char": "Pola Debevoise", "movie": "How to Marry a Millionaire", "id": "/m/0jzmyb", "actor": "</text><entity type="PERSON">Marilyn Monroe</entity><text>"}
+dumb_blonde	{"char": "Romy White", "movie": "Romy and </text><entity type="PERSON">Michele</entity><text>'s High School Reunion", "id": "/m/0k2p5c", "actor": "Mira Sorvino"}
+dumb_blonde	{"char": "</text><entity type="PERSON">Michele Weinberger</entity><text>", "movie": "Romy and </text><entity type="PERSON">Michele</entity><text>'s High School Reunion", "id": "/m/0k2p5j", "actor": "</text><entity type="PERSON">Lisa Kudrow</entity><text>"}
+dumb_blonde	{"char": "Suzanne Stone Maretto", "movie": "To Die For", "id": "/m/0k75t3", "actor": "Nicole Kidman"}
+dumb_blonde	{"char": "Rocky Horror - A Creation", "movie": "The Rocky Horror Picture Show", "id": "/m/02tb6wq", "actor": "</text><entity type="PERSON">Peter Hinwood</entity><text>"}
+dumb_blonde	{"char": "</text><entity type="PERSON">Mia</entity><text>", "movie": "Stan Helsing", "id": "/m/0gc3g1p", "actor": "Desi Lydic"}
+dumb_blonde	{"char": "Lina Lamont", "movie": "Singin' in the Rain", "id": "/m/0k3b2r", "actor": "</text><entity type="PERSON">Jean Hagen</entity><text>"}
+dumb_muscle	{"char": "Lennie Pike", "movie": "It's a Mad, Mad, Mad, Mad World", "id": "/m/01z0cck", "actor": "</text><entity type="PERSON">Jonathan Winters</entity><text>"}
+dumb_muscle	{"char": "Mongo", "movie": "Blazing Saddles", "id": "/m/04w0vjn", "actor": "</text><entity type="PERSON">Alex Karras</entity><text>"}
+dumb_muscle	{"char": "</text><entity type="PERSON">Fezzik</entity><text>", "movie": "The Princess Bride", "id": "/m/0k65zh", "actor": "Andr\u00e9 the </text><entity type="ORG">Giant</entity><text>"}
+dumb_muscle	{"char": "Karl Childers", "movie": "Sling Blade", "id": "/m/0k3dtt", "actor": "</text><entity type="PERSON">Billy Bob Thornton</entity><text>"}
+eccentric_mentor	{"char": "Aughra", "movie": "The Dark Crystal", "id": "/m/02vbpft", "actor": "Billie Whitelaw"}
+eccentric_mentor	{"char": "Mr. </text><entity type="PERSON">Kesuke Miyagi</entity><text>", "movie": "The Karate Kid", "id": "/m/0k5jxz", "actor": "</text><entity type="PERSON">Pat Morita</entity><text>"}
+eccentric_mentor	{"char": "Yoda", "movie": "Star Wars Episode V: The Empire Strikes Back", "id": "/m/02sg6hm", "actor": "Frank Oz"}
+eccentric_mentor	{"char": "Gandalf", "movie": "The Lord of the Rings: The Fellowship of the Ring", "id": "/m/0k5s9d", "actor": "</text><entity type="PERSON">Ian McKellen</entity><text>"}
+eccentric_mentor	{"char": "Fin Raziel", "movie": "Willow", "id": "/m/0k837x", "actor": "</text><entity type="PERSON">Patricia Hayes</entity><text>"}
+egomaniac_hunter	{"char": "</text><entity type="PERSON">Clayton</entity><text>", "movie": "Tarzan", "id": "/m/0k42s4", "actor": "Brian Blessed"}
+egomaniac_hunter	{"char": "Gaston", "movie": "Beauty and the Beast", "id": "/m/0jv4jc", "actor": "</text><entity type="PERSON">Richard White</entity><text>"}
+egomaniac_hunter	{"char": "</text><entity type="PERSON">Charles Muntz</entity><text>", "movie": "Up", "id": "/m/045_c9z", "actor": "</text><entity type="PERSON">Christopher Plummer</entity><text>"}
+egomaniac_hunter	{"char": "</text><entity type="PERSON">John Wilson</entity><text>", "movie": "White Hunter, Black Heart", "id": "/m/0k818w", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+egomaniac_hunter	{"char": "Victor Quartermaine", "movie": "Wallace &amp; Gromit: The Curse of the Were-Rabbit", "id": "/m/0k7vr9", "actor": "</text><entity type="PERSON">Ralph Fiennes</entity><text>"}
+egomaniac_hunter	{"char": "The Predator", "movie": "Predator 2", "id": "/m/03lpp78", "actor": "</text><entity type="PERSON">Kevin Peter Hall</entity><text>"}
+egomaniac_hunter	{"char": "The Predator", "movie": "Predator", "id": "/m/0h34xg2", "actor": "</text><entity type="PERSON">Peter Cullen</entity><text>"}
+evil_prince	{"char": "</text><entity type="PERSON">Prince Yu</entity><text>", "movie": "Curse of the Golden Flower", "id": "/m/0gbxx9x", "actor": "</text><entity type="PERSON">Junjie Qin</entity><text>"}
+evil_prince	{"char": "Crown Prince Leopold", "movie": "The Illusionist", "id": "/m/0k5f_q", "actor": "Rufus Sewell"}
+evil_prince	{"char": "</text><entity type="PERSON">Commodus</entity><text>", "movie": "Gladiator", "id": "/m/0jytd4", "actor": "</text><entity type="PERSON">Joaquin Phoenix</entity><text>"}
+evil_prince	{"char": "Lord Nelson Rathbone", "movie": "Shanghai Knights", "id": "/m/02vd4f4", "actor": "</text><entity type="PERSON">Aidan Gillen</entity><text>"}
+evil_prince	{"char": "Prince Nuada", "movie": "Hellboy 2: The Golden Army", "id": "/m/04m9lhl", "actor": "</text><entity type="PERSON">Luke Goss</entity><text>"}
+evil_prince	{"char": "Nizam", "movie": "Prince of </text><entity type="GPE">Persia</entity><text>: The Sands of Time", "id": "/m/04m5488", "actor": "</text><entity type="PERSON">Ben Kingsley</entity><text>"}
+evil_prince	{"char": "Prince Otwani", "movie": "Sheena", "id": "/m/0k36bq", "actor": "</text><entity type="PERSON">Trevor Thomas</entity><text>"}
+evil_prince	{"char": "Prince Humperdinck", "movie": "The Princess Bride", "id": "/m/0k65z0", "actor": "</text><entity type="PERSON">Chris Sarandon</entity><text>"}
+fastest_gun_in_the_west	{"char": "</text><entity type="PERSON">Jim</entity><text>", "movie": "Blazing Saddles", "id": "/m/0jvhqr", "actor": "</text><entity type="PERSON">Gene Wilder</entity><text>"}
+fastest_gun_in_the_west	{"char": "Bret Maverick", "movie": "Maverick", "id": "/m/0k0hyr", "actor": "</text><entity type="PERSON">Mel Gibson</entity><text>"}
+fastest_gun_in_the_west	{"char": "</text><entity type="PERSON">Ned Nederlander</entity><text>", "movie": "\u00a1Three Amigos!", "id": "/m/0jshd9", "actor": "Martin Short"}
+fastest_gun_in_the_west	{"char": "Harmonica", "movie": "Once Upon a Time in the West", "id": "/m/0k1j46", "actor": "</text><entity type="PERSON">Charles Bronson</entity><text>"}
+fastest_gun_in_the_west	{"char": "Sheriff Woody", "movie": "Toy Story", "id": "/m/0k78tv", "actor": "</text><entity type="PERSON">Tom Hanks</entity><text>"}
+fastest_gun_in_the_west	{"char": "Ben Wade", "movie": "3:10 to Yuma", "id": "/m/03hqy08", "actor": "</text><entity type="PERSON">Russell Crowe</entity><text>"}
+fastest_gun_in_the_west	{"char": "</text><entity type="ORG">RoboCop</entity><text>", "movie": "</text><entity type="ORG">RoboCop</entity><text>", "id": "/m/0h5q82q", "actor": "</text><entity type="PERSON">Peter Weller</entity><text>"}
+father_to_his_men	{"char": "Capt. </text><entity type="PERSON">Mikhail Polenin</entity><text>", "movie": "K-19: The Widowmaker", "id": "/m/0j_9gv", "actor": "</text><entity type="PERSON">Liam Neeson</entity><text>"}
+father_to_his_men	{"char": "Capt. Nathan Cutting Brittles", "movie": "She Wore a Yellow Ribbon", "id": "/m/0k35w2", "actor": "</text><entity type="PERSON">John Wayne</entity><text>"}
+father_to_his_men	{"char": "Maximus Decimus Meridius", "movie": "Gladiator", "id": "/m/0jytc_", "actor": "</text><entity type="PERSON">Russell Crowe</entity><text>"}
+father_to_his_men	{"char": "</text><entity type="PERSON">Jack Aubrey</entity><text>", "movie": "Master and Commander: The Far Side of the World", "id": "/m/0k0h66", "actor": "</text><entity type="PERSON">Russell Crowe</entity><text>"}
+father_to_his_men	{"char": "Captain </text><entity type="PERSON">Benjamin L. Willard</entity><text>", "movie": "Apocalypse Now", "id": "/m/0jtp2f", "actor": "</text><entity type="PERSON">Martin Sheen</entity><text>"}
+father_to_his_men	{"char": "Captain of the 'Weser'", "movie": "Das Boot", "id": "/m/0j47kxy", "actor": "G\u00fcnter </text><entity type="PERSON">Lamprecht</entity><text>"}
+father_to_his_men	{"char": "Captain </text><entity type="PERSON">Nemo</entity><text>", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0k5nrw", "actor": "</text><entity type="PERSON">Naseeruddin Shah</entity><text>"}
+father_to_his_men	{"char": "Capt. </text><entity type="PERSON">James 'Bugger'</entity><text> Staros", "movie": "The Thin Red Line", "id": "/m/0k6nwg", "actor": "</text><entity type="PERSON">Elias Koteas</entity><text>"}
+father_to_his_men	{"char": "Gen. </text><entity type="PERSON">Robert E. Lee</entity><text>", "movie": "Gettysburg", "id": "/m/0jyqwm", "actor": "</text><entity type="PERSON">Martin Sheen</entity><text>"}
+father_to_his_men	{"char": "General </text><entity type="PERSON">Kuribayashi</entity><text>", "movie": "Letters from Iwo Jima", "id": "/m/03jtctp", "actor": "</text><entity type="PERSON">Ken Watanabe</entity><text>"}
+father_to_his_men	{"char": "Lt. Commander </text><entity type="PERSON">Ron Hunter</entity><text>", "movie": "Crimson Tide", "id": "/m/0jwsnp", "actor": "</text><entity type="ORG">Denzel Washington</entity><text>"}
+father_to_his_men	{"char": "</text><entity type="PERSON">Christopher Pike</entity><text>", "movie": "Star Trek", "id": "/m/03ld2yg", "actor": "</text><entity type="PERSON">Bruce Greenwood</entity><text>"}
+father_to_his_men	{"char": "</text><entity type="PERSON">Zordon</entity><text>", "movie": "Mighty Morphin' Power Rangers: The Movie", "id": "/m/0k0nmw", "actor": "</text><entity type="PERSON">Nicholas Bell</entity><text>"}
+father_to_his_men	{"char": "</text><entity type="GPE">Wolfstan</entity><text>", "movie": "Black Death", "id": "/m/0cg03cg", "actor": "</text><entity type="PERSON">John Lynch</entity><text>"}
+father_to_his_men	{"char": "Major </text><entity type="PERSON">Henry West</entity><text>", "movie": "28 Days Later", "id": "/m/0jskmk", "actor": "</text><entity type="PERSON">Christopher Eccleston</entity><text>"}
+final_girl	{"char": "</text><entity type="PERSON">Nancy Thompson</entity><text>", "movie": "A Nightmare on Elm Street", "id": "/m/0jsvgr", "actor": "Heather Langenkamp"}
+final_girl	{"char": "</text><entity type="PERSON">Sidney Prescott</entity><text>", "movie": "Scream", "id": "/m/0k2_bc", "actor": "Neve Campbell"}
+final_girl	{"char": "</text><entity type="PERSON">Ellen Ripley</entity><text>", "movie": "Alien", "id": "/m/0jt7sz", "actor": "Sigourney Weaver"}
+final_girl	{"char": "</text><entity type="PERSON">Sarah Connor</entity><text>", "movie": "The Terminator", "id": "/m/0k6m_h", "actor": "</text><entity type="PERSON">Linda Hamilton</entity><text>"}
+final_girl	{"char": "</text><entity type="PERSON">Laurie Strode</entity><text>", "movie": "Halloween", "id": "/m/0jz2x0", "actor": "</text><entity type="PERSON">Jamie Lee Curtis</entity><text>"}
+final_girl	{"char": "</text><entity type="PERSON">Whitney Miller</entity><text>", "movie": "Friday the 13th", "id": "/m/04ls8ty", "actor": "</text><entity type="PERSON">Amanda Righetti</entity><text>"}
+gadgeteer_genius	{"char": "</text><entity type="PERSON">Tony Stark</entity><text>", "movie": "Iron Man", "id": "/m/0j1__hv", "actor": "</text><entity type="PERSON">Robert Downey Jr.</entity><text>"}
+gadgeteer_genius	{"char": "Dr. </text><entity type="PERSON">Loveless</entity><text>", "movie": "Wild Wild West", "id": "/m/0k82tm", "actor": "</text><entity type="PERSON">Kenneth Branagh</entity><text>"}
+gadgeteer_genius	{"char": "Artemus Gordon", "movie": "Wild Wild West", "id": "/m/0k82tg", "actor": "</text><entity type="PERSON">Kevin Kline</entity><text>"}
+gadgeteer_genius	{"char": "Lewis", "movie": "Meet the Robinsons", "id": "/m/0k0kn_", "actor": "</text><entity type="PERSON">Tom Selleck</entity><text>"}
+gadgeteer_genius	{"char": "Anakin Skywalker", "movie": "Star Wars Episode I: </text><entity type="ORG">The Phantom Menace</entity><text>", "id": "/m/02sg5rn", "actor": "</text><entity type="PERSON">Jake Lloyd</entity><text>"}
+gadgeteer_genius	{"char": "</text><entity type="PERSON">Ling Ling Fat</entity><text>", "movie": "Forbidden City Cop", "id": "/m/02vb6nv", "actor": "</text><entity type="PERSON">Stephen Chow</entity><text>"}
+gadgeteer_genius	{"char": "Lucius Fox", "movie": "The Dark Knight", "id": "/m/045yrqg", "actor": "Morgan Freeman"}
+gentleman_thief	{"char": "</text><entity type="PERSON">John Robie</entity><text>", "movie": "To Catch a Thief", "id": "/m/0k75r_", "actor": "Cary Grant"}
+gentleman_thief	{"char": "Sir </text><entity type="PERSON">Charles Lytton</entity><text>", "movie": "The Pink Panther", "id": "/m/0k63yr", "actor": "David Niven"}
+gentleman_thief	{"char": "</text><entity type="PERSON">Neil McCauley</entity><text>", "movie": "Heat", "id": "/m/0jz8sq", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+gentleman_thief	{"char": "</text><entity type="PERSON">Rodney Skinner</entity><text>", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0k5ns5", "actor": "</text><entity type="PERSON">Tony Curran</entity><text>"}
+gentleman_thief	{"char": "Cobb", "movie": "Inception", "id": "/m/0667g_f", "actor": "Leonardo DiCaprio"}
+gentleman_thief	{"char": "</text><entity type="PERSON">Nick Wells</entity><text>", "movie": "The Score", "id": "/m/0k6d1f", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+granola_person	{"char": "</text><entity type="PERSON">Beth</entity><text>", "movie": "</text><entity type="PERSON">John Tucker</entity><text> Must Die", "id": "/m/0j_6h2", "actor": "Sophia Bush"}
+granola_person	{"char": "Jasper Palmer", "movie": "Children of Men", "id": "/m/0jwbh7", "actor": "</text><entity type="PERSON">Michael Caine</entity><text>"}
+granola_person	{"char": "</text><entity type="PERSON">Max Dennison</entity><text>", "movie": "Hocus Pocus", "id": "/m/02vd92w", "actor": "Omri Katz"}
+granola_person	{"char": "</text><entity type="PERSON">Lotte Schwartz</entity><text>", "movie": "Being </text><entity type="PERSON">John Malkovich</entity><text>", "id": "/m/0jv6mp", "actor": "</text><entity type="PERSON">Cameron Diaz</entity><text>"}
+granola_person	{"char": "Ana Pascal", "movie": "Stranger Than Fiction", "id": "/m/0k3t_x", "actor": "</text><entity type="PERSON">Maggie Gyllenhaal</entity><text>"}
+granola_person	{"char": "</text><entity type="PERSON">Ashley</entity><text>", "movie": "</text><entity type="GPE">Orange County</entity><text>", "id": "/m/0k1m4g", "actor": "Schuyler Fisk"}
+granola_person	{"char": "</text><entity type="PERSON">Sheldon Mopes</entity><text>", "movie": "Death to Smoochy", "id": "/m/0jx3b8", "actor": "Edward Norton"}
+granola_person	{"char": "</text><entity type="PERSON">Bill Django</entity><text>", "movie": "The Men Who Stare at Goats", "id": "/m/06679y8", "actor": "</text><entity type="PERSON">Jeff Bridges</entity><text>"}
+grumpy_old_man	{"char": "</text><entity type="PERSON">Max Goldman</entity><text>", "movie": "Grumpy Old Men", "id": "/m/02vcwz0", "actor": "</text><entity type="PERSON">Walter Matthau</entity><text>"}
+grumpy_old_man	{"char": "</text><entity type="PERSON">Walt Kowalski</entity><text>", "movie": "Gran Torino", "id": "/m/059t435", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+grumpy_old_man	{"char": "</text><entity type="PERSON">Carl Fredricksen</entity><text>", "movie": "Up", "id": "/m/045_cb3", "actor": "Ed Asner"}
+grumpy_old_man	{"char": "</text><entity type="PERSON">Howard Beale</entity><text>", "movie": "Network", "id": "/m/0k168v", "actor": "</text><entity type="PERSON">Peter Finch</entity><text>"}
+grumpy_old_man	{"char": "Judge </text><entity type="PERSON">Elihu Smails</entity><text>", "movie": "Caddyshack", "id": "/m/04w0v_v", "actor": "</text><entity type="PERSON">Ted Knight</entity><text>"}
+hardboiled_detective	{"char": "</text><entity type="PERSON">Sam Spade</entity><text>", "movie": "The Maltese Falcon", "id": "/m/04dmkpj", "actor": "</text><entity type="PERSON">Humphrey Bogart</entity><text>"}
+hardboiled_detective	{"char": "</text><entity type="PERSON">Philip Marlowe</entity><text>", "movie": "The Big Sleep", "id": "/m/0k4gwm", "actor": "</text><entity type="PERSON">Humphrey Bogart</entity><text>"}
+hardboiled_detective	{"char": "Dist. </text><entity type="PERSON">Atty</entity><text>. </text><entity type="PERSON">Martin Ferguson</entity><text>", "movie": "The Enforcer", "id": "/m/0k4_sm", "actor": "</text><entity type="PERSON">Humphrey Bogart</entity><text>"}
+hardboiled_detective	{"char": "Capt. '</text><entity type="PERSON">Rip</entity><text>' Murdock", "movie": "Dead Reckoning", "id": "/m/0jx253", "actor": "</text><entity type="PERSON">Humphrey Bogart</entity><text>"}
+hardboiled_detective	{"char": "</text><entity type="PERSON">Jeff Bailey</entity><text>", "movie": "Out of the Past", "id": "/m/0k1nzj", "actor": "</text><entity type="PERSON">Robert Mitchum</entity><text>"}
+hardboiled_detective	{"char": "J. J. Gittes", "movie": "Chinatown", "id": "/m/0jwcjk", "actor": "</text><entity type="PERSON">Jack Nicholson</entity><text>"}
+hardboiled_detective	{"char": "Eddie Valiant", "movie": "Who Framed Roger Rabbit", "id": "/m/0k81jp", "actor": "</text><entity type="PERSON">Bob Hoskins</entity><text>"}
+hardboiled_detective	{"char": "</text><entity type="PERSON">Rick Deckard</entity><text>", "movie": "</text><entity type="PERSON">Blade Runner</entity><text>", "id": "/m/0jvhbm", "actor": "Harrison Ford"}
+heartbroken_badass	{"char": "</text><entity type="PERSON">Mina Harker</entity><text>", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0k5ns0", "actor": "Peta Wilson"}
+heartbroken_badass	{"char": "</text><entity type="PERSON">James Bond</entity><text>", "movie": "Quantum of </text><entity type="ORG">Solace</entity><text>", "id": "/m/03hqwg_", "actor": "</text><entity type="PERSON">Daniel Craig</entity><text>"}
+heartbroken_badass	{"char": "</text><entity type="PERSON">Max Rockatansky</entity><text>", "movie": "Mad Max", "id": "/m/0k09b2", "actor": "</text><entity type="PERSON">Mel Gibson</entity><text>"}
+heartbroken_badass	{"char": "Josey Wales", "movie": "The Outlaw Josey Wales", "id": "/m/0k61jr", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+heartbroken_badass	{"char": "</text><entity type="GPE">Tallahassee</entity><text>", "movie": "</text><entity type="GPE">Zombieland</entity><text>", "id": "/m/05skv28", "actor": "Woody Harrelson"}
+heartbroken_badass	{"char": "</text><entity type="PERSON">Bruce Wayne</entity><text>", "movie": "The Dark Knight Rises", "id": "/m/0n4g1dv", "actor": "Christian Bale"}
+heartbroken_badass	{"char": "</text><entity type="PERSON">Bill</entity><text>", "movie": "Kill Bill Volume 1", "id": "/m/0j_fvv", "actor": "</text><entity type="PERSON">David Carradine</entity><text>"}
+henpecked_husband	{"char": "Norbit", "movie": "Norbit", "id": "/m/01z0rf5", "actor": "Eddie Murphy"}
+henpecked_husband	{"char": "</text><entity type="PERSON">Bobby Davis</entity><text>", "movie": "Wild Hogs", "id": "/m/0256cyz", "actor": "</text><entity type="PERSON">Martin Lawrence</entity><text>"}
+henpecked_husband	{"char": "Dr. </text><entity type="PERSON">Ernest Menville</entity><text>", "movie": "Death Becomes Her", "id": "/m/0jx2_4", "actor": "</text><entity type="PERSON">Bruce Willis</entity><text>"}
+henpecked_husband	{"char": "Dr. </text><entity type="PERSON">Howard Bannister</entity><text>", "movie": "What's Up, </text><entity type="PERSON">Doc</entity><text>?", "id": "/m/0k7_cy", "actor": "</text><entity type="PERSON">Ryan O'Neal</entity><text>"}
+henpecked_husband	{"char": "Ned Schneebly", "movie": "School of Rock", "id": "/m/0k2zjr", "actor": "</text><entity type="PERSON">Mike White</entity><text>"}
+hitman_with_a_heart	{"char": "Julian Noble", "movie": "The Matador", "id": "/m/0k5wt7", "actor": "Pierce Brosnan"}
+hitman_with_a_heart	{"char": "Ghost Dog", "movie": "Ghost Dog: The Way of the Samurai", "id": "/m/0jyr6h", "actor": "Forest Whitaker"}
+hitman_with_a_heart	{"char": "Jimmy 'The Tulip' Tudeski", "movie": "The Whole Nine Yards", "id": "/m/0k6x0x", "actor": "</text><entity type="PERSON">Bruce Willis</entity><text>"}
+hitman_with_a_heart	{"char": "Mr. </text><entity type="PERSON">Goodkat</entity><text>", "movie": "Lucky Number Slevin", "id": "/m/0k087f", "actor": "</text><entity type="PERSON">Bruce Willis</entity><text>"}
+hitman_with_a_heart	{"char": "</text><entity type="PERSON">John Lee</entity><text>", "movie": "The Replacement Killers", "id": "/m/0k68kd", "actor": "Chow Yun-Fat"}
+hitman_with_a_heart	{"char": "Il Duce", "movie": "The Boondock Saints", "id": "/m/0k4k6j", "actor": "</text><entity type="PERSON">Billy Connolly</entity><text>"}
+hitman_with_a_heart	{"char": "</text><entity type="PERSON">Jason Bourne</entity><text>", "movie": "The Bourne Identity", "id": "/m/0k4kcz", "actor": "</text><entity type="PERSON">Matt Damon</entity><text>"}
+hitman_with_a_heart	{"char": "</text><entity type="PERSON">Frank Falenczyk</entity><text>", "movie": "You Kill Me", "id": "/m/02vb7cx", "actor": "</text><entity type="PERSON">Ben Kingsley</entity><text>"}
+hitman_with_a_heart	{"char": "</text><entity type="PERSON">Wesley Gibson</entity><text>", "movie": "Wanted", "id": "/m/02vb_l5", "actor": "</text><entity type="PERSON">James McAvoy</entity><text>"}
+hitman_with_a_heart	{"char": "Vincent", "movie": "Collateral", "id": "/m/0jwkz6", "actor": "</text><entity type="PERSON">Tom Cruise</entity><text>"}
+jerk_jock	{"char": "</text><entity type="PERSON">Austin</entity><text>", "movie": "Not Another Teen Movie", "id": "/m/0k1cs5", "actor": "</text><entity type="PERSON">Eric Christian Olsen</entity><text>"}
+jerk_jock	{"char": "</text><entity type="PERSON">Johnny Lawrence</entity><text>", "movie": "The Karate Kid", "id": "/m/0k5jyf", "actor": "</text><entity type="PERSON">William Zabka</entity><text>"}
+jerk_jock	{"char": "Gaston", "movie": "Beauty and the Beast", "id": "/m/0jv4jc", "actor": "</text><entity type="PERSON">Richard White</entity><text>"}
+jerk_jock	{"char": "</text><entity type="PERSON">Jim</entity><text>", "movie": "Edward Scissorhands", "id": "/m/0jxqwd", "actor": "</text><entity type="PERSON">Anthony Michael Hall</entity><text>"}
+jerk_jock	{"char": "Biff Tannen", "movie": "Back to the Future", "id": "/m/0jty60", "actor": "</text><entity type="PERSON">Thomas F. Wilson</entity><text>"}
+jerk_jock	{"char": "Kurt Kelly", "movie": "Heathers", "id": "/m/0h5slxp", "actor": "Lance Fenton"}
+jerk_jock	{"char": "Bo", "movie": "Cursed", "id": "/m/0jwwhw", "actor": "Milo Ventimiglia"}
+jerk_jock	{"char": "</text><entity type="PERSON">Mike Dexter</entity><text>", "movie": "Can't Hardly Wait", "id": "/m/03jsnmf", "actor": "</text><entity type="PERSON">Peter Facinelli</entity><text>"}
+jerk_jock	{"char": "</text><entity type="PERSON">Garth</entity><text>", "movie": "Alpha and Omega", "id": "/m/0d2jcym", "actor": "Chris Carmack"}
+junkie_prophet	{"char": "Agatha", "movie": "Minority Report", "id": "/m/0k0pgt", "actor": "</text><entity type="PERSON">Samantha Morton</entity><text>"}
+junkie_prophet	{"char": "</text><entity type="PERSON">Cassie Holmes</entity><text>", "movie": "Push", "id": "/m/040kc5w", "actor": "Dakota Fanning"}
+klutz	{"char": "</text><entity type="PERSON">Mia Thermopolis</entity><text>", "movie": "The Princess Diaries", "id": "/m/02vbfh2", "actor": "</text><entity type="PERSON">Anne Hathaway</entity><text>"}
+klutz	{"char": "Seymour Krelborn", "movie": "Little Shop of Horrors", "id": "/m/0k020r", "actor": "</text><entity type="PERSON">Rick Moranis</entity><text>"}
+loser_protagonist	{"char": "</text><entity type="PERSON">Paul Blart</entity><text>", "movie": "</text><entity type="PERSON">Paul Blart</entity><text>: Mall Cop", "id": "/m/059sm0m", "actor": "</text><entity type="PERSON">Kevin James</entity><text>"}
+loser_protagonist	{"char": "Sidney Young", "movie": "How to </text><entity type="ORG">Lose Friends &amp; Alienate</entity><text> People", "id": "/m/040l_q8", "actor": "</text><entity type="PERSON">Simon Pegg</entity><text>"}
+loser_protagonist	{"char": "Dennis", "movie": "Run, Fat Boy, Run", "id": "/m/03lvx8n", "actor": "</text><entity type="PERSON">Simon Pegg</entity><text>"}
+loser_protagonist	{"char": "</text><entity type="PERSON">Mark Bellison</entity><text>", "movie": "The Invention of Lying", "id": "/m/062xh9l", "actor": "</text><entity type="PERSON">Ricky Gervais</entity><text>"}
+loser_protagonist	{"char": "Dewey </text><entity type="PERSON">Finn</entity><text>", "movie": "School of Rock", "id": "/m/0k2zjf", "actor": "</text><entity type="PERSON">Jack Black</entity><text>"}
+loser_protagonist	{"char": "</text><entity type="PERSON">Rob Gordon</entity><text>", "movie": "High Fidelity", "id": "/m/02vb_jp", "actor": "</text><entity type="PERSON">John Cusack</entity><text>"}
+loveable_rogue	{"char": "Han Solo", "movie": "Star Wars Episode IV: A New Hope", "id": "/m/0k3r1_", "actor": "Harrison Ford"}
+loveable_rogue	{"char": "Captain </text><entity type="PERSON">Jack Sparrow</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xxm", "actor": "Johnny Depp"}
+loveable_rogue	{"char": "</text><entity type="PERSON">Peter Blood</entity><text>", "movie": "Captain Blood", "id": "/m/02vb_m3", "actor": "</text><entity type="PERSON">Errol Flynn</entity><text>"}
+loveable_rogue	{"char": "Capt. </text><entity type="PERSON">Louis Renault</entity><text>", "movie": "Casablanca", "id": "/m/05286qg", "actor": "</text><entity type="PERSON">Claude Rains</entity><text>"}
+loveable_rogue	{"char": "Abu", "movie": "The Thief of Bagdad", "id": "/m/0k6nkk", "actor": "Sabu Dastagir"}
+loveable_rogue	{"char": "Eames", "movie": "Inception", "id": "/m/07lkzl3", "actor": "</text><entity type="PERSON">Tom Hardy</entity><text>"}
+loveable_rogue	{"char": "</text><entity type="PERSON">Rodney Skinner</entity><text>", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0k5ns5", "actor": "</text><entity type="PERSON">Tony Curran</entity><text>"}
+loveable_rogue	{"char": "</text><entity type="PERSON">Harold Hill</entity><text>", "movie": "The Music Man", "id": "/m/04hv61w", "actor": "</text><entity type="PERSON">Matthew Broderick</entity><text>"}
+loveable_rogue	{"char": "Wolverine", "movie": "X-Men", "id": "/m/0k86q4", "actor": "Hugh Jackman"}
+master_swordsman	{"char": "Qui-Gon Jinn", "movie": "Star Wars Episode I: </text><entity type="ORG">The Phantom Menace</entity><text>", "id": "/m/0k3qyf", "actor": "</text><entity type="PERSON">Liam Neeson</entity><text>"}
+master_swordsman	{"char": "Obi-Wan Kenobi", "movie": "Star Wars Episode I: </text><entity type="ORG">The Phantom Menace</entity><text>", "id": "/m/0k3qy3", "actor": "Ewan McGregor"}
+master_swordsman	{"char": "</text><entity type="PERSON">Darth Vader</entity><text>", "movie": "Star Wars Episode V: The Empire Strikes Back", "id": "/m/02nwtmm", "actor": "</text><entity type="PERSON">James Earl Jones</entity><text>"}
+master_swordsman	{"char": "Inigo Montoya", "movie": "The Princess Bride", "id": "/m/0k65z5", "actor": "</text><entity type="PERSON">Mandy Patinkin</entity><text>"}
+master_swordsman	{"char": "</text><entity type="PERSON">Bill</entity><text>", "movie": "Kill Bill Volume 1", "id": "/m/0j_fvv", "actor": "</text><entity type="PERSON">David Carradine</entity><text>"}
+master_swordsman	{"char": "</text><entity type="PERSON">Archibald Cunningham</entity><text>", "movie": "</text><entity type="PERSON">Rob Roy</entity><text>", "id": "/m/0k2ltj", "actor": "</text><entity type="PERSON">Tim</entity><text> Roth"}
+master_swordsman	{"char": "</text><entity type="PERSON">Madmartigan</entity><text>", "movie": "Willow", "id": "/m/0k8378", "actor": "Val Kilmer"}
+master_swordsman	{"char": "Nameless", "movie": "Hero", "id": "/m/0jzcr5", "actor": "</text><entity type="PERSON">Jet Li</entity><text>"}
+master_swordsman	{"char": "Broken Sword", "movie": "Hero", "id": "/m/0jzcrb", "actor": "</text><entity type="PERSON">Tony Leung</entity><text> </text><entity type="PERSON">Chiu Wai</entity><text>"}
+master_swordsman	{"char": "Aragorn", "movie": "The Lord of the Rings: The Return of the King", "id": "/m/0k5scp", "actor": "</text><entity type="PERSON">Viggo Mortensen</entity><text>"}
+master_swordsman	{"char": "Blade", "movie": "Blade", "id": "/m/0jvh78", "actor": "</text><entity type="PERSON">Wesley Snipes</entity><text>"}
+master_swordsman	{"char": "He-Man", "movie": "Masters of the </text><entity type="ORG">Universe</entity><text>", "id": "/m/0k0h9d", "actor": "</text><entity type="PERSON">Dolph Lundgren</entity><text>"}
+morally_bankrupt_banker	{"char": "Mr. </text><entity type="PERSON">Perkins</entity><text>", "movie": "Despicable Me", "id": "/m/06zzgw6", "actor": "</text><entity type="PERSON">Will Arnett</entity><text>"}
+morally_bankrupt_banker	{"char": "</text><entity type="PERSON">Patrick Bateman</entity><text>", "movie": "American Psycho", "id": "/m/0jtfcj", "actor": "Christian Bale"}
+morally_bankrupt_banker	{"char": "</text><entity type="PERSON">Henry F. Potter</entity><text>", "movie": "It's a Wonderful Life", "id": "/m/0j_11c", "actor": "Lionel Barrymore"}
+officer_and_a_gentleman	{"char": "</text><entity type="PERSON">Norrington</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xyd", "actor": "Jack Davenport"}
+officer_and_a_gentleman	{"char": "Col. </text><entity type="PERSON">Robert Gould Shaw</entity><text>", "movie": "Glory", "id": "/m/0jyts_", "actor": "</text><entity type="PERSON">Matthew Broderick</entity><text>"}
+officer_and_a_gentleman	{"char": "</text><entity type="PERSON">Jack Aubrey</entity><text>", "movie": "Master and Commander: The Far Side of the World", "id": "/m/0k0h66", "actor": "</text><entity type="PERSON">Russell Crowe</entity><text>"}
+officer_and_a_gentleman	{"char": "Captain Nicholls", "movie": "War Horse", "id": "/m/0gkcn1g", "actor": "</text><entity type="PERSON">Tom Hiddleston</entity><text>"}
+ophelia	{"char": "Elisabeth Burrows", "movie": "Don't Say a Word", "id": "/m/0jxfnl", "actor": "Brittany Murphy"}
+ophelia	{"char": "Crazy </text><entity type="PERSON">Cora</entity><text>", "movie": "</text><entity type="PERSON">Quigley Down</entity><text> Under", "id": "/m/02tb5g1", "actor": "</text><entity type="PERSON">Laura San Giacomo</entity><text>"}
+ophelia	{"char": "</text><entity type="PERSON">Justine</entity><text>", "movie": "Melancholia", "id": "/m/0gkj0cn", "actor": "Kirsten Dunst"}
+ophelia	{"char": "Gina Montana", "movie": "Scarface", "id": "/m/0k2ysf", "actor": "</text><entity type="PERSON">Mary Elizabeth Mastrantonio</entity><text>"}
+ophelia	{"char": "</text><entity type="PERSON">Jane Olsen</entity><text>", "movie": "The Cabinet of Dr. </text><entity type="PERSON">Caligari</entity><text>", "id": "/m/08cqh60", "actor": "Lil Dagover"}
+playful_hacker	{"char": "</text><entity type="PERSON">Kevin Flynn</entity><text>", "movie": "Tron", "id": "/m/0k7cbl", "actor": "</text><entity type="PERSON">Jeff Bridges</entity><text>"}
+playful_hacker	{"char": "</text><entity type="PERSON">Sam Flynn</entity><text>", "movie": "Tron: Legacy", "id": "/m/062y97x", "actor": "Garrett Hedlund"}
+playful_hacker	{"char": "Riley Poole", "movie": "National Treasure", "id": "/m/0k14vc", "actor": "</text><entity type="PERSON">Justin Bartha</entity><text>"}
+playful_hacker	{"char": "</text><entity type="PERSON">David Lightman</entity><text>", "movie": "</text><entity type="ORG">WarGames</entity><text>", "id": "/m/0k7w8p", "actor": "</text><entity type="PERSON">Matthew Broderick</entity><text>"}
+playful_hacker	{"char": "Mr. </text><entity type="PERSON">Universe</entity><text>", "movie": "Serenity", "id": "/m/0k31lb", "actor": "</text><entity type="PERSON">David Krumholtz</entity><text>"}
+prima_donna	{"char": "Lina Lamont", "movie": "Singin' in the Rain", "id": "/m/0k3b2r", "actor": "</text><entity type="PERSON">Jean Hagen</entity><text>"}
+prima_donna	{"char": "Sharpay Evans", "movie": "High School Musical", "id": "/m/0jzdz2", "actor": "Ashley Tisdale"}
+prima_donna	{"char": "Sharpay Evans", "movie": "High School Musical 2", "id": "/m/02vc3dx", "actor": "Ashley Tisdale"}
+prima_donna	{"char": "Sharpay Evans", "movie": "High School Musical 3: Senior Year", "id": "/m/03lyytc", "actor": "Ashley Tisdale"}
+prima_donna	{"char": "Margo Channing", "movie": "All About Eve", "id": "/m/0jt8y2", "actor": "</text><entity type="PERSON">Bette Davis</entity><text>"}
+prima_donna	{"char": "</text><entity type="PERSON">Norma Desmond</entity><text>", "movie": "Sunset Boulevard", "id": "/m/0k3ybb", "actor": "</text><entity type="PERSON">Gloria Swanson</entity><text>"}
+psycho_for_hire	{"char": "</text><entity type="PERSON">Gaear Grimsrud</entity><text>", "movie": "Fargo", "id": "/m/0jy2x0", "actor": "</text><entity type="PERSON">Peter Stormare</entity><text>"}
+psycho_for_hire	{"char": "Harlen Maguire", "movie": "Road to Perdition", "id": "/m/0k2ljt", "actor": "Jude Law"}
+psycho_for_hire	{"char": "Mr. </text><entity type="PERSON">Blonde</entity><text>", "movie": "Reservoir Dogs", "id": "/m/0k2ggy", "actor": "</text><entity type="PERSON">Michael Madsen</entity><text>"}
+psycho_for_hire	{"char": "Red Grant", "movie": "From </text><entity type="GPE">Russia</entity><text> with Love", "id": "/m/04p7pxj", "actor": "</text><entity type="PERSON">Robert Shaw</entity><text>"}
+psycho_for_hire	{"char": "Anton Chigurh", "movie": "No Country for Old Men", "id": "/m/03lgvz6", "actor": "</text><entity type="PERSON">Javier Bardem</entity><text>"}
+psycho_for_hire	{"char": "Jackson Rippner", "movie": "Red Eye", "id": "/m/0k2dm9", "actor": "</text><entity type="PERSON">Cillian Murphy</entity><text>"}
+psycho_for_hire	{"char": "Staff </text><entity type="PERSON">Sergeant Robert Barnes</entity><text>", "movie": "Platoon", "id": "/m/0k1yyt", "actor": "</text><entity type="PERSON">Tom Berenger</entity><text>"}
+psycho_for_hire	{"char": "</text><entity type="PERSON">George Higgins</entity><text>", "movie": "8mm", "id": "/m/03jsz47", "actor": "</text><entity type="PERSON">Chris Bauer</entity><text>"}
+psycho_for_hire	{"char": "Major </text><entity type="PERSON">Arnold Toht</entity><text>", "movie": "</text><entity type="ORG">Indiana Jones</entity><text> and the Raiders of the Lost Ark", "id": "/m/02nwzyz", "actor": "</text><entity type="PERSON">Ronald Lacey</entity><text>"}
+psycho_for_hire	{"char": "Mortimer Brewster", "movie": "Arsenic and Old Lace", "id": "/m/0jtr3s", "actor": "Cary Grant"}
+psycho_for_hire	{"char": "Col. </text><entity type="PERSON">Paul Tanner</entity><text>", "movie": "My Fellow Americans", "id": "/m/04q604c", "actor": "</text><entity type="PERSON">Everett McGill</entity><text>"}
+psycho_for_hire	{"char": "Bullet Tooth Tony", "movie": "Snatch", "id": "/m/0k3gbw", "actor": "Vinnie Jones"}
+psycho_for_hire	{"char": "Waingro", "movie": "Heat", "id": "/m/03jrl1d", "actor": "Kevin Gage"}
+psycho_for_hire	{"char": "</text><entity type="PERSON">Jack Wilson</entity><text>", "movie": "Shane", "id": "/m/0k34x6", "actor": "</text><entity type="PERSON">Jack Palance</entity><text>"}
+psycho_for_hire	{"char": "Isaacs", "movie": "</text><entity type="ORG">Hanna</entity><text>", "id": "/m/0gh94vc", "actor": "</text><entity type="PERSON">Tom Hollander</entity><text>"}
+psycho_for_hire	{"char": "</text><entity type="PERSON">Frank</entity><text>", "movie": "Once Upon a Time in the West", "id": "/m/0k1j4j", "actor": "</text><entity type="PERSON">Henry Fonda</entity><text>"}
+pupil_turned_to_evil	{"char": "Count Dooku", "movie": "Star Wars Episode II: Attack of the </text><entity type="ORG">Clones</entity><text>", "id": "/m/0k3q_8", "actor": "</text><entity type="PERSON">Christopher Lee</entity><text>"}
+pupil_turned_to_evil	{"char": "</text><entity type="PERSON">Aaron Hallam</entity><text>", "movie": "The Hunted", "id": "/m/03ls4jv", "actor": "Benicio del Toro"}
+retired_outlaw	{"char": "</text><entity type="PERSON">William Munny</entity><text>", "movie": "Unforgiven", "id": "/m/0k7l31", "actor": "</text><entity type="PERSON">Clint Eastwood</entity><text>"}
+retired_outlaw	{"char": "Ned Logan", "movie": "Unforgiven", "id": "/m/04xg29q", "actor": "Morgan Freeman"}
+retired_outlaw	{"char": "Butch Cassidy", "movie": "</text><entity type="PERSON">Butch Cassidy</entity><text> and </text><entity type="ORG">the Sundance Kid</entity><text>", "id": "/m/04ky2tz", "actor": "</text><entity type="PERSON">Paul Newman</entity><text>"}
+retired_outlaw	{"char": "The Sundance Kid", "movie": "</text><entity type="PERSON">Butch Cassidy</entity><text> and </text><entity type="ORG">the Sundance Kid</entity><text>", "id": "/m/0jvzx9", "actor": "</text><entity type="PERSON">Robert Redford</entity><text>"}
+retired_outlaw	{"char": "</text><entity type="PERSON">Patrick Floyd '</entity><text>Pat' Garrett", "movie": "Young Guns II", "id": "/m/03jsysn", "actor": "</text><entity type="PERSON">William Petersen</entity><text>"}
+retired_outlaw	{"char": "</text><entity type="PERSON">Roy O'Bannon</entity><text>", "movie": "Shanghai Noon", "id": "/m/0k34yw", "actor": "</text><entity type="PERSON">Owen Wilson</entity><text>"}
+revenge	{"char": "Inigo Montoya", "movie": "The Princess Bride", "id": "/m/0k65z5", "actor": "</text><entity type="PERSON">Mandy Patinkin</entity><text>"}
+revenge	{"char": "</text><entity type="PERSON">Khan Noonien</entity><text> Singh", "movie": "Star Trek II: The Wrath of Khan", "id": "/m/02h8fyx", "actor": "Ricardo Montalb\u00e1n"}
+revenge	{"char": "Col. </text><entity type="PERSON">Douglas Mortimer</entity><text>", "movie": "For a Few Dollars More", "id": "/m/0jybsw", "actor": "</text><entity type="PERSON">Lee Van Cleef</entity><text>"}
+revenge	{"char": "Leonard", "movie": "Memento", "id": "/m/0k0l33", "actor": "Guy Pearce"}
+revenge	{"char": "Harmonica", "movie": "Once Upon a Time in the West", "id": "/m/0k1j46", "actor": "</text><entity type="PERSON">Charles Bronson</entity><text>"}
+revenge	{"char": "Conan the Barbarian", "movie": "Conan the Destroyer", "id": "/m/0jwmfk", "actor": "</text><entity type="PERSON">Arnold Schwarzenegger</entity><text>"}
+romantic_runnerup	{"char": "Lon Hammond Jr.", "movie": "The Notebook", "id": "/m/04lsjwd", "actor": "</text><entity type="PERSON">James Marsden</entity><text>"}
+romantic_runnerup	{"char": "Prince Edward", "movie": "Enchanted", "id": "/m/0jxvm9", "actor": "</text><entity type="PERSON">James Marsden</entity><text>"}
+romantic_runnerup	{"char": "</text><entity type="PERSON">James Norrington</entity><text>", "movie": "Pirates of the Caribbean: At World's End", "id": "/m/0k1xw3", "actor": "Jack Davenport"}
+romantic_runnerup	{"char": "Julian Mercer", "movie": "Something's Gotta Give", "id": "/m/0k3jn6", "actor": "Keanu Reeves"}
+romantic_runnerup	{"char": "Michael Grates", "movie": "Reality Bites", "id": "/m/0k2ct2", "actor": "</text><entity type="PERSON">Ben Stiller</entity><text>"}
+romantic_runnerup	{"char": "Proteus", "movie": "Sinbad: Legend of the Seven Seas", "id": "/m/02vc177", "actor": "</text><entity type="PERSON">Joseph Fiennes</entity><text>"}
+self_made_man	{"char": "</text><entity type="PERSON">George Kittredge</entity><text>", "movie": "The Philadelphia Story", "id": "/m/0h6f8kc", "actor": "</text><entity type="PERSON">John Howard</entity><text>"}
+self_made_man	{"char": "</text><entity type="PERSON">Roger Callaway</entity><text>", "movie": "It Takes Two", "id": "/m/0j_0s0", "actor": "</text><entity type="PERSON">Steve Guttenberg</entity><text>"}
+self_made_man	{"char": "Daniel \"Rudy\" Ruettiger", "movie": "</text><entity type="PERSON">Rudy</entity><text>", "id": "/m/02tb8j3", "actor": "Sean Astin"}
+slacker	{"char": "</text><entity type="PERSON">Brodie Bruce</entity><text>", "movie": "Mallrats", "id": "/m/07ldy8x", "actor": "</text><entity type="PERSON">Jason Lee</entity><text>"}
+slacker	{"char": "</text><entity type="PERSON">Dale Denton</entity><text>", "movie": "</text><entity type="ORG">Pineapple Express</entity><text>", "id": "/m/02t9zmj", "actor": "</text><entity type="PERSON">Seth Rogen</entity><text>"}
+slacker	{"char": "</text><entity type="PERSON">Ben Stone</entity><text>", "movie": "Knocked Up", "id": "/m/0j_ks0", "actor": "</text><entity type="PERSON">Seth Rogen</entity><text>"}
+slacker	{"char": "Shaun", "movie": "Shaun of the Dead", "id": "/m/0k35n0", "actor": "</text><entity type="PERSON">Simon Pegg</entity><text>"}
+slacker	{"char": "</text><entity type="PERSON">Kumar Patel</entity><text>", "movie": "Harold &amp; Kumar Go to White Castle", "id": "/m/0jz5zx", "actor": "</text><entity type="PERSON">Kal Penn</entity><text>"}
+slacker	{"char": "</text><entity type="PERSON">Kumar Patel</entity><text>", "movie": "</text><entity type="ORG">Harold &amp;</entity><text> </text><entity type="PERSON">Kumar Escape</entity><text> from Guantanamo Bay", "id": "/m/02vdfc2", "actor": "</text><entity type="PERSON">Kal Penn</entity><text>"}
+slacker	{"char": "Romy White", "movie": "Romy and </text><entity type="PERSON">Michele</entity><text>'s High School Reunion", "id": "/m/0k2p5c", "actor": "Mira Sorvino"}
+slacker	{"char": "</text><entity type="PERSON">Michele Weinberger</entity><text>", "movie": "Romy and </text><entity type="PERSON">Michele</entity><text>'s High School Reunion", "id": "/m/0k2p5j", "actor": "</text><entity type="PERSON">Lisa Kudrow</entity><text>"}
+slacker	{"char": "</text><entity type="PERSON">John Winger</entity><text>", "movie": "Stripes", "id": "/m/0k3w4y", "actor": "</text><entity type="PERSON">Bill Murray</entity><text>"}
+slacker	{"char": "Dewey </text><entity type="PERSON">Finn</entity><text>", "movie": "School of Rock", "id": "/m/0k2zjf", "actor": "</text><entity type="PERSON">Jack Black</entity><text>"}
+slacker	{"char": "Aram Finklestein", "movie": "The Rebound", "id": "/m/064yxrp", "actor": "</text><entity type="PERSON">Justin Bartha</entity><text>"}
+stoner	{"char": "</text><entity type="PERSON">Jay</entity><text>", "movie": "Dogma", "id": "/m/0jxdkm", "actor": "Jason Mewes"}
+stoner	{"char": "</text><entity type="PERSON">Bill S. Preston</entity><text>, </text><entity type="GPE">Esq</entity><text>.", "movie": "Bill &amp; Ted's Excellent Adventure", "id": "/m/0jvcqm", "actor": "Alex Winter"}
+stoner	{"char": "</text><entity type="PERSON">Ted</entity><text> \"Theodore\" Logan", "movie": "Bill &amp; Ted's Excellent Adventure", "id": "/m/0jvcqg", "actor": "Keanu Reeves"}
+stoner	{"char": "Jeff Spicoli", "movie": "Fast Times at Ridgemont High", "id": "/m/0jy30b", "actor": "</text><entity type="PERSON">Sean Penn</entity><text>"}
+stoner	{"char": "</text><entity type="PERSON">Luke Shapiro</entity><text>", "movie": "The Wackness", "id": "/m/040lm10", "actor": "Josh Peck"}
+stoner	{"char": "</text><entity type="PERSON">Kumar Patel</entity><text>", "movie": "Harold &amp; Kumar Go to White Castle", "id": "/m/0jz5zx", "actor": "</text><entity type="PERSON">Kal Penn</entity><text>"}
+stoner	{"char": "</text><entity type="PERSON">Harold Lee</entity><text>", "movie": "Harold &amp; Kumar Go to White Castle", "id": "/m/0jz5zr", "actor": "</text><entity type="PERSON">John Cho</entity><text>"}
+stoner	{"char": "</text><entity type="PERSON">Dale Denton</entity><text>", "movie": "</text><entity type="ORG">Pineapple Express</entity><text>", "id": "/m/02t9zmj", "actor": "</text><entity type="PERSON">Seth Rogen</entity><text>"}
+stoner	{"char": "Red", "movie": "</text><entity type="ORG">Pineapple Express</entity><text>", "id": "/m/04zk2_k", "actor": "</text><entity type="PERSON">Danny McBride</entity><text>"}
+stoner	{"char": "Saul Silver", "movie": "</text><entity type="ORG">Pineapple Express</entity><text>", "id": "/m/02vb3yc", "actor": "</text><entity type="PERSON">James Franco</entity><text>"}
+stoner	{"char": "Thadeous", "movie": "Your Highness", "id": "/m/07zm_ym", "actor": "</text><entity type="PERSON">Danny McBride</entity><text>"}
+stoner	{"char": "Fabious", "movie": "Your Highness", "id": "/m/07zm_zv", "actor": "</text><entity type="PERSON">James Franco</entity><text>"}
+stoner	{"char": "</text><entity type="PERSON">Marty Mikalski</entity><text>", "movie": "The Cabin in the Woods", "id": "/m/083z84s", "actor": "Fran Kranz"}
+storyteller	{"char": "Dilios", "movie": "300", "id": "/m/0jsg_x", "actor": "</text><entity type="PERSON">David Wenham</entity><text>"}
+storyteller	{"char": "Ed Bloom - Young", "movie": "Big Fish", "id": "/m/0jvbkh", "actor": "Ewan McGregor"}
+storyteller	{"char": "Garth McCann", "movie": "Secondhand Lions", "id": "/m/0k309k", "actor": "</text><entity type="PERSON">Michael Caine</entity><text>"}
+storyteller	{"char": "</text><entity type="PERSON">Wendy Darling</entity><text>", "movie": "</text><entity type="PERSON">Peter Pan</entity><text>", "id": "/m/0k1vn1", "actor": "</text><entity type="PERSON">Rachel Hurd-Wood</entity><text>"}
+stupid_crooks	{"char": "Sol", "movie": "Snatch", "id": "/m/03jtd2p", "actor": "</text><entity type="PERSON">Lennie James</entity><text>"}
+stupid_crooks	{"char": "Vinny", "movie": "Snatch", "id": "/m/03lsltz", "actor": "</text><entity type="PERSON">Robbie Gee</entity><text>"}
+stupid_crooks	{"char": "Tyrone", "movie": "Snatch", "id": "/m/09hy0ym", "actor": "Ade"}
+stupid_crooks	{"char": "</text><entity type="PERSON">Jerry Lundegaard</entity><text>", "movie": "Fargo", "id": "/m/0jy2wd", "actor": "</text><entity type="PERSON">William H. Macy</entity><text>"}
+stupid_crooks	{"char": "</text><entity type="PERSON">Vincent Vega</entity><text>", "movie": "Pulp Fiction", "id": "/m/01xlj4l", "actor": "</text><entity type="PERSON">John Travolta</entity><text>"}
+surfer_dude	{"char": "</text><entity type="PERSON">Ted</entity><text> \"Theodore\" Logan", "movie": "Bill &amp; Ted's Excellent Adventure", "id": "/m/0jvcqg", "actor": "Keanu Reeves"}
+surfer_dude	{"char": "</text><entity type="PERSON">Bill S. Preston</entity><text>, </text><entity type="GPE">Esq</entity><text>.", "movie": "Bill &amp; Ted's Excellent Adventure", "id": "/m/0jvcqm", "actor": "Alex Winter"}
+surfer_dude	{"char": "Jeff Spicoli", "movie": "Fast Times at Ridgemont High", "id": "/m/0jy30b", "actor": "</text><entity type="PERSON">Sean Penn</entity><text>"}
+surfer_dude	{"char": "Chicken Joe", "movie": "Surf's Up", "id": "/m/02_wz7y", "actor": "</text><entity type="PERSON">Jon Heder</entity><text>"}
+surfer_dude	{"char": "</text><entity type="PERSON">Geek</entity><text>", "movie": "Surf's Up", "id": "/m/02_wz9s", "actor": "</text><entity type="PERSON">Jeff Bridges</entity><text>"}
+surfer_dude	{"char": "</text><entity type="PERSON">Stoney Brown</entity><text>", "movie": "Encino Man", "id": "/m/0jxvpr", "actor": "Pauly Shore"}
+surfer_dude	{"char": "Crawl", "movie": "Son in Law", "id": "/m/02tb5qh", "actor": "Pauly Shore"}
+surfer_dude	{"char": "</text><entity type="PERSON">Bud Macintosh</entity><text>", "movie": "Bio-Dome", "id": "/m/02vcwzp", "actor": "Pauly Shore"}
+surfer_dude	{"char": "</text><entity type="PERSON">Lance B. Johnson</entity><text>", "movie": "Apocalypse Now", "id": "/m/02vd4sl", "actor": "</text><entity type="PERSON">Sam Bottoms</entity><text>"}
+the_chief	{"char": "Dreyfus", "movie": "The Pink Panther", "id": "/m/0k63xm", "actor": "</text><entity type="PERSON">Kevin Kline</entity><text>"}
+the_chief	{"char": "Lt. </text><entity type="PERSON">Andrew Bogomil</entity><text>", "movie": "Beverly Hills Cop", "id": "/m/045xnnw", "actor": "Ronny Cox"}
+the_chief	{"char": "The Chief", "movie": "Dirty Harry", "id": "/m/0cg54hp", "actor": "</text><entity type="PERSON">John Larch</entity><text>"}
+the_editor	{"char": "</text><entity type="PERSON">Ben Bradlee</entity><text>", "movie": "All the President's Men", "id": "/m/0jt9_0", "actor": "Jason Robards"}
+the_editor	{"char": "</text><entity type="PERSON">Walter Burns</entity><text>", "movie": "His Girl Friday", "id": "/m/0jzg14", "actor": "Cary Grant"}
+tranquil_fury	{"char": "</text><entity type="PERSON">Eric Draven</entity><text>", "movie": "The Crow", "id": "/m/0k4td6", "actor": "</text><entity type="PERSON">Brandon Lee</entity><text>"}
+tranquil_fury	{"char": "</text><entity type="PERSON">John Preston</entity><text>", "movie": "Equilibrium", "id": "/m/0jxwq8", "actor": "Christian Bale"}
+tranquil_fury	{"char": "</text><entity type="PERSON">Ethan Hunt</entity><text>", "movie": "Mission: Impossible", "id": "/m/0k0qpl", "actor": "</text><entity type="PERSON">Tom Cruise</entity><text>"}
+tranquil_fury	{"char": "Inigo Montoya", "movie": "The Princess Bride", "id": "/m/0k65z5", "actor": "</text><entity type="PERSON">Mandy Patinkin</entity><text>"}
+tranquil_fury	{"char": "</text><entity type="PERSON">David Sumner</entity><text>", "movie": "Straw Dogs", "id": "/m/0k3v65", "actor": "</text><entity type="PERSON">Dustin Hoffman</entity><text>"}
+tranquil_fury	{"char": "</text><entity type="PERSON">Max Cady</entity><text>", "movie": "Cape Fear", "id": "/m/0jw22y", "actor": "</text><entity type="PERSON">Robert De Niro</entity><text>"}
+tranquil_fury	{"char": "</text><entity type="PERSON">Driver</entity><text>", "movie": "Drive", "id": "/m/0g4vml8", "actor": "Ryan Gosling"}
+trickster	{"char": "Han Solo", "movie": "Star Wars Episode V: The Empire Strikes Back", "id": "/m/01xpntj", "actor": "Harrison Ford"}
+trickster	{"char": "Captain </text><entity type="PERSON">Jack Sparrow</entity><text>", "movie": "Pirates of the Caribbean: Dead Man's Chest", "id": "/m/0k1xxm", "actor": "Johnny Depp"}
+trickster	{"char": "</text><entity type="PERSON">Tyler Durden</entity><text>", "movie": "Fight Club", "id": "/m/0jy5tj", "actor": "Brad Pitt"}
+trickster	{"char": "Mr. </text><entity type="PERSON">Nick</entity><text>", "movie": "The Imaginarium of Dr. Parnassus", "id": "/m/03kz4l5", "actor": "</text><entity type="PERSON">Tom Waits</entity><text>"}
+trickster	{"char": "</text><entity type="PERSON">Loki</entity><text>", "movie": "Thor", "id": "/m/0855mjk", "actor": "</text><entity type="PERSON">Tom Hiddleston</entity><text>"}
+valley_girl	{"char": "</text><entity type="PERSON">Julie Richman</entity><text>", "movie": "Valley Girl", "id": "/m/03jprhz", "actor": "</text><entity type="PERSON">Deborah Foreman</entity><text>"}
+valley_girl	{"char": "Cher Horowitz", "movie": "Clueless", "id": "/m/0jwjsy", "actor": "</text><entity type="PERSON">Alicia Silverstone</entity><text>"}
+valley_girl	{"char": "Romy White", "movie": "Romy and </text><entity type="PERSON">Michele</entity><text>'s High School Reunion", "id": "/m/0k2p5c", "actor": "Mira Sorvino"}
+valley_girl	{"char": "Buffy Summers", "movie": "Buffy the Vampire Slayer", "id": "/m/0jvy0r", "actor": "</text><entity type="PERSON">Kristy Swanson</entity><text>"}
+valley_girl	{"char": "Elle Woods", "movie": "Legally Blonde", "id": "/m/0j_wm4", "actor": "Reese Witherspoon"}
+valley_girl	{"char": "Karen", "movie": "White Chicks", "id": "/m/045xr4n", "actor": "Busy Philipps"}
+warrior_poet	{"char": "</text><entity type="PERSON">Katsumoto</entity><text>", "movie": "The Last Samurai", "id": "/m/0k5n1r", "actor": "</text><entity type="PERSON">Ken Watanabe</entity><text>"}
+warrior_poet	{"char": "</text><entity type="PERSON">Arthur Burns</entity><text>", "movie": "The Proposition", "id": "/m/0k66rt", "actor": "</text><entity type="PERSON">Danny Huston</entity><text>"}
+warrior_poet	{"char": "</text><entity type="PERSON">Zohan</entity><text>", "movie": "You Don't </text><entity type="PERSON">Mess</entity><text> with the </text><entity type="GPE">Zohan</entity><text>", "id": "/m/03hqx35", "actor": "Adam Sandler"}
+warrior_poet	{"char": "Broken Sword", "movie": "Hero", "id": "/m/0jzcrb", "actor": "</text><entity type="PERSON">Tony Leung</entity><text> Chiu Wai"}
+warrior_poet	{"char": "Colonel </text><entity type="PERSON">Walter E. Kurtz</entity><text>", "movie": "Apocalypse Now", "id": "/m/0jtp23", "actor": "Marlon Brando"}
+warrior_poet	{"char": "Master </text><entity type="PERSON">Li Mu Bai</entity><text>", "movie": "Crouching Tiger, </text><entity type="PERSON">Hidden Dragon</entity><text>", "id": "/m/0jwt__", "actor": "Chow Yun-Fat"}
+warrior_poet	{"char": "Tool", "movie": "The Expendables", "id": "/m/05tb1tv", "actor": "Mickey Rourke"}
+warrior_poet	{"char": "</text><entity type="PERSON">T. E. Lawrence</entity><text>", "movie": "Lawrence of Arabia", "id": "/m/0j_tdt", "actor": "</text><entity type="PERSON">Peter O'Toole</entity><text>"}
+warrior_poet	{"char": "Horton the Elephant", "movie": "Horton Hears a Who!", "id": "/m/05tgl99", "actor": "</text><entity type="PERSON">Jim Carrey</entity><text>"}
+young_gun	{"char": "Chico", "movie": "The Magnificent Seven", "id": "/m/0k5tn5", "actor": "Horst Buchholz"}
+young_gun	{"char": "Morgan Earp", "movie": "Tombstone", "id": "/m/0k776f", "actor": "</text><entity type="PERSON">Bill Paxton</entity><text>"}
+young_gun	{"char": "Colorado Ryan", "movie": "Rio Bravo", "id": "/m/0k2kqg", "actor": "</text><entity type="PERSON">Ricky Nelson</entity><text>"}
+young_gun	{"char": "</text><entity type="PERSON">Tom Sawyer</entity><text>", "movie": "</text><entity type="ORG">The League of Extraordinary Gentlemen</entity><text>", "id": "/m/0k5nsh", "actor": "Shane West"}
+young_gun	{"char": "</text><entity type="PERSON">William H. '</entity><text>Billy the Kid' Bonney", "movie": "Young Guns II", "id": "/m/03lrjk0", "actor": "Emilio Estevez"}
+young_gun	{"char": "Jake", "movie": "Silverado", "id": "/m/0k39jj", "actor": "</text><entity type="PERSON">Kevin Costner</entity><text>"}
+</text></plot></movie>
